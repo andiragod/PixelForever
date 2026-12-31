@@ -1,0 +1,788 @@
+Pixel Forever web player: Java class library source. GPL-3.0-or-later. The JavaScript part is readable in index.html.
+//// java/lang/Exception.java
+package java.lang; public class Exception extends Throwable{public Exception(){}public Exception(String s){super(s);}}
+//// java/lang/Error.java
+package java.lang; public class Error extends Throwable{public Error(){}public Error(String s){super(s);}}
+//// java/lang/RuntimeException.java
+package java.lang; public class RuntimeException extends Exception{public RuntimeException(){}public RuntimeException(String s){super(s);}}
+//// java/lang/ArithmeticException.java
+package java.lang; public class ArithmeticException extends RuntimeException{public ArithmeticException(){}public ArithmeticException(String s){super(s);}}
+//// java/lang/ArrayStoreException.java
+package java.lang; public class ArrayStoreException extends RuntimeException{public ArrayStoreException(){}public ArrayStoreException(String s){super(s);}}
+//// java/lang/ClassCastException.java
+package java.lang; public class ClassCastException extends RuntimeException{public ClassCastException(){}public ClassCastException(String s){super(s);}}
+//// java/lang/IllegalArgumentException.java
+package java.lang; public class IllegalArgumentException extends RuntimeException{public IllegalArgumentException(){}public IllegalArgumentException(String s){super(s);}}
+//// java/lang/IllegalMonitorStateException.java
+package java.lang; public class IllegalMonitorStateException extends RuntimeException{public IllegalMonitorStateException(){}public IllegalMonitorStateException(String s){super(s);}}
+//// java/lang/IllegalStateException.java
+package java.lang; public class IllegalStateException extends RuntimeException{public IllegalStateException(){}public IllegalStateException(String s){super(s);}}
+//// java/lang/IndexOutOfBoundsException.java
+package java.lang; public class IndexOutOfBoundsException extends RuntimeException{public IndexOutOfBoundsException(){}public IndexOutOfBoundsException(String s){super(s);}}
+//// java/lang/NegativeArraySizeException.java
+package java.lang; public class NegativeArraySizeException extends RuntimeException{public NegativeArraySizeException(){}public NegativeArraySizeException(String s){super(s);}}
+//// java/lang/NullPointerException.java
+package java.lang; public class NullPointerException extends RuntimeException{public NullPointerException(){}public NullPointerException(String s){super(s);}}
+//// java/lang/SecurityException.java
+package java.lang; public class SecurityException extends RuntimeException{public SecurityException(){}public SecurityException(String s){super(s);}}
+//// java/lang/UnsupportedOperationException.java
+package java.lang; public class UnsupportedOperationException extends RuntimeException{public UnsupportedOperationException(){}public UnsupportedOperationException(String s){super(s);}}
+//// java/lang/ArrayIndexOutOfBoundsException.java
+package java.lang; public class ArrayIndexOutOfBoundsException extends IndexOutOfBoundsException{public ArrayIndexOutOfBoundsException(){}public ArrayIndexOutOfBoundsException(String s){super(s);}public ArrayIndexOutOfBoundsException(int i){super(String.valueOf(i));}}
+//// java/lang/StringIndexOutOfBoundsException.java
+package java.lang; public class StringIndexOutOfBoundsException extends IndexOutOfBoundsException{public StringIndexOutOfBoundsException(){}public StringIndexOutOfBoundsException(String s){super(s);}public StringIndexOutOfBoundsException(int i){super(String.valueOf(i));}}
+//// java/lang/NumberFormatException.java
+package java.lang; public class NumberFormatException extends IllegalArgumentException{public NumberFormatException(){}public NumberFormatException(String s){super(s);}}
+//// java/lang/IllegalThreadStateException.java
+package java.lang; public class IllegalThreadStateException extends IllegalArgumentException{public IllegalThreadStateException(){}public IllegalThreadStateException(String s){super(s);}}
+//// java/lang/ClassNotFoundException.java
+package java.lang; public class ClassNotFoundException extends Exception{public ClassNotFoundException(){}public ClassNotFoundException(String s){super(s);}}
+//// java/lang/IllegalAccessException.java
+package java.lang; public class IllegalAccessException extends Exception{public IllegalAccessException(){}public IllegalAccessException(String s){super(s);}}
+//// java/lang/InstantiationException.java
+package java.lang; public class InstantiationException extends Exception{public InstantiationException(){}public InstantiationException(String s){super(s);}}
+//// java/lang/InterruptedException.java
+package java.lang; public class InterruptedException extends Exception{public InterruptedException(){}public InterruptedException(String s){super(s);}}
+//// java/lang/CloneNotSupportedException.java
+package java.lang; public class CloneNotSupportedException extends Exception{public CloneNotSupportedException(){}public CloneNotSupportedException(String s){super(s);}}
+//// java/lang/VirtualMachineError.java
+package java.lang; public class VirtualMachineError extends Error{public VirtualMachineError(){}public VirtualMachineError(String s){super(s);}}
+//// java/lang/LinkageError.java
+package java.lang; public class LinkageError extends Error{public LinkageError(){}public LinkageError(String s){super(s);}}
+//// java/lang/NoClassDefFoundError.java
+package java.lang; public class NoClassDefFoundError extends LinkageError{public NoClassDefFoundError(){}public NoClassDefFoundError(String s){super(s);}}
+//// java/lang/NoSuchMethodError.java
+package java.lang; public class NoSuchMethodError extends LinkageError{public NoSuchMethodError(){}public NoSuchMethodError(String s){super(s);}}
+//// java/lang/OutOfMemoryError.java
+package java.lang; public class OutOfMemoryError extends VirtualMachineError{public OutOfMemoryError(){}public OutOfMemoryError(String s){super(s);}}
+//// java/lang/StackOverflowError.java
+package java.lang; public class StackOverflowError extends VirtualMachineError{public StackOverflowError(){}public StackOverflowError(String s){super(s);}}
+//// java/lang/InternalError.java
+package java.lang; public class InternalError extends VirtualMachineError{public InternalError(){}public InternalError(String s){super(s);}}
+//// java/util/EmptyStackException.java
+package java.util; public class EmptyStackException extends RuntimeException{public EmptyStackException(){}public EmptyStackException(String s){super(s);}}
+//// java/util/NoSuchElementException.java
+package java.util; public class NoSuchElementException extends RuntimeException{public NoSuchElementException(){}public NoSuchElementException(String s){super(s);}}
+//// java/io/IOException.java
+package java.io; public class IOException extends Exception{public IOException(){}public IOException(String s){super(s);}}
+//// java/io/EOFException.java
+package java.io; public class EOFException extends IOException{public EOFException(){}public EOFException(String s){super(s);}}
+//// java/io/InterruptedIOException.java
+package java.io; public class InterruptedIOException extends IOException{public InterruptedIOException(){}public InterruptedIOException(String s){super(s);}}
+//// java/io/UTFDataFormatException.java
+package java.io; public class UTFDataFormatException extends IOException{public UTFDataFormatException(){}public UTFDataFormatException(String s){super(s);}}
+//// java/io/UnsupportedEncodingException.java
+package java.io; public class UnsupportedEncodingException extends IOException{public UnsupportedEncodingException(){}public UnsupportedEncodingException(String s){super(s);}}
+//// javax/microedition/rms/RecordStoreException.java
+package javax.microedition.rms; public class RecordStoreException extends Exception{public RecordStoreException(){}public RecordStoreException(String s){super(s);}}
+//// javax/microedition/rms/InvalidRecordIDException.java
+package javax.microedition.rms; public class InvalidRecordIDException extends RecordStoreException{public InvalidRecordIDException(){}public InvalidRecordIDException(String s){super(s);}}
+//// javax/microedition/rms/RecordStoreFullException.java
+package javax.microedition.rms; public class RecordStoreFullException extends RecordStoreException{public RecordStoreFullException(){}public RecordStoreFullException(String s){super(s);}}
+//// javax/microedition/rms/RecordStoreNotFoundException.java
+package javax.microedition.rms; public class RecordStoreNotFoundException extends RecordStoreException{public RecordStoreNotFoundException(){}public RecordStoreNotFoundException(String s){super(s);}}
+//// javax/microedition/rms/RecordStoreNotOpenException.java
+package javax.microedition.rms; public class RecordStoreNotOpenException extends RecordStoreException{public RecordStoreNotOpenException(){}public RecordStoreNotOpenException(String s){super(s);}}
+//// javax/microedition/media/MediaException.java
+package javax.microedition.media; public class MediaException extends Exception{public MediaException(){}public MediaException(String s){super(s);}}
+//// javax/microedition/midlet/MIDletStateChangeException.java
+package javax.microedition.midlet; public class MIDletStateChangeException extends Exception{public MIDletStateChangeException(){}public MIDletStateChangeException(String s){super(s);}}
+//// javax/microedition/io/ConnectionNotFoundException.java
+package javax.microedition.io; public class ConnectionNotFoundException extends java.io.IOException{public ConnectionNotFoundException(){}public ConnectionNotFoundException(String s){super(s);}}
+//// java/lang/Object.java
+package java.lang;
+public class Object {
+ public Object(){}
+ public final native Class getClass();
+ public native int hashCode();
+ public boolean equals(Object o){return this==o;}
+ public String toString(){return getClass().getName()+"@"+Integer.toHexString(hashCode());}
+ protected Object clone() throws CloneNotSupportedException{return null;}
+ public final native void notify();
+ public final native void notifyAll();
+ public final native void wait(long t) throws InterruptedException;
+ public final void wait(long t,int n) throws InterruptedException{wait(n>0?t+1:t);}
+ public final void wait() throws InterruptedException{wait(0L);}
+ protected void finalize() throws Throwable{}
+}
+//// java/lang/Class.java
+package java.lang;
+public final class Class {
+ private Class(){}
+ public static native Class forName(String n) throws ClassNotFoundException;
+ public Object newInstance() throws InstantiationException,IllegalAccessException{return make();}
+ private native Object make();
+ public native boolean isInstance(Object o);
+ public native boolean isAssignableFrom(Class c);
+ public native boolean isInterface();
+ public native boolean isArray();
+ public native String getName();
+ public java.io.InputStream getResourceAsStream(String n){byte[] b=pf.Host.resource(getName(),n);return b==null?null:new java.io.ByteArrayInputStream(b);}
+ public String toString(){return (isInterface()?"interface ":"class ")+getName();}
+}
+//// java/lang/String.java
+package java.lang;
+public final class String implements Comparable,CharSequence {
+ public String(){} public String(String s){} public String(char[] c){} public String(char[] c,int o,int n){}
+ public String(byte[] b){} public String(byte[] b,int o,int n){} public String(StringBuffer b){} public String(StringBuilder b){}
+ public String(byte[] b,String e) throws java.io.UnsupportedEncodingException{} public String(byte[] b,int o,int n,String e) throws java.io.UnsupportedEncodingException{}
+ public native int length(); public native char charAt(int i);
+ public native void getChars(int a,int b,char[] d,int e);
+ public native byte[] getBytes(); public native byte[] getBytes(String e) throws java.io.UnsupportedEncodingException;
+ public native boolean equals(Object o); public native boolean equalsIgnoreCase(String s);
+ public native int compareTo(String s); public int compareTo(Object o){return compareTo((String)o);}
+ public native boolean regionMatches(boolean i,int a,String s,int b,int n);
+ public boolean regionMatches(int a,String s,int b,int n){return regionMatches(false,a,s,b,n);}
+ public native boolean startsWith(String s,int o); public boolean startsWith(String s){return startsWith(s,0);}
+ public native boolean endsWith(String s); public native int hashCode();
+ public int indexOf(int c){return indexOf(c,0);} public native int indexOf(int c,int f);
+ public int lastIndexOf(int c){return lastIndexOf(c,length()-1);} public native int lastIndexOf(int c,int f);
+ public int indexOf(String s){return indexOf(s,0);} public native int indexOf(String s,int f);
+ public native int lastIndexOf(String s);
+ public native boolean isEmpty(); public native boolean contains(CharSequence s);
+ public String substring(int a){return substring(a,length());} public native String substring(int a,int b);
+ public CharSequence subSequence(int a,int b){return substring(a,b);}
+ public native String concat(String s); public native String replace(char a,char b);
+ public native String toLowerCase(); public native String toUpperCase(); public native String trim();
+ public native String toString(); public native char[] toCharArray(); public native String intern();
+ public static String valueOf(Object o){return o==null?"null":o.toString();}
+ public static native String valueOf(char[] c); public static native String valueOf(char[] c,int o,int n);
+ public static String valueOf(boolean b){return b?"true":"false";}
+ public static native String valueOf(char c); public static native String valueOf(int i); public static native String valueOf(long l);
+ public static native String valueOf(float f); public static native String valueOf(double d);
+}
+//// java/lang/CharSequence.java
+package java.lang; public interface CharSequence{int length();char charAt(int i);CharSequence subSequence(int a,int b);String toString();}
+//// java/lang/Comparable.java
+package java.lang; public interface Comparable{int compareTo(Object o);}
+//// java/lang/Runnable.java
+package java.lang; public interface Runnable{void run();}
+//// java/lang/Cloneable.java
+package java.lang; public interface Cloneable{}
+//// java/io/Serializable.java
+package java.io; public interface Serializable{}
+//// java/lang/AbstractStringBuilder.java
+package java.lang;
+abstract class AbstractStringBuilder implements CharSequence {
+ native void set(String s);
+ public native int length(); public native char charAt(int i); public native void setCharAt(int i,char c);
+ public native void setLength(int n); public int capacity(){return length()+16;} public void ensureCapacity(int n){}
+ public native void getChars(int a,int b,char[] d,int e); public native String toString();
+ public String substring(int a){return toString().substring(a);} public String substring(int a,int b){return toString().substring(a,b);}
+ public CharSequence subSequence(int a,int b){return substring(a,b);}
+ public int indexOf(String s){return toString().indexOf(s);}
+ native void add(String s); native void ins(int i,String s); native void del(int a,int b); native void rev(); native void addc(char c); native void addi(int c);
+}
+//// java/lang/StringBuffer.java
+package java.lang;
+public final class StringBuffer extends AbstractStringBuilder {
+ public StringBuffer(){set("");} public StringBuffer(int n){set("");} public StringBuffer(String s){set(s.toString());}
+ public StringBuffer append(Object o){add(String.valueOf(o));return this;} public StringBuffer append(String s){add(s);return this;}
+ public StringBuffer append(char[] c){add(String.valueOf(c));return this;} public StringBuffer append(char[] c,int o,int n){add(String.valueOf(c,o,n));return this;}
+ public StringBuffer append(boolean b){add(b?"true":"false");return this;} public StringBuffer append(char c){addc(c);return this;}
+ public StringBuffer append(int i){addi(i);return this;} public StringBuffer append(long i){add(String.valueOf(i));return this;}
+ public StringBuffer append(float i){add(String.valueOf(i));return this;} public StringBuffer append(double i){add(String.valueOf(i));return this;}
+ public StringBuffer append(StringBuffer b){add(String.valueOf(b));return this;}
+ public StringBuffer delete(int a,int b){del(a,b);return this;} public StringBuffer deleteCharAt(int i){del(i,i+1);return this;}
+ public StringBuffer insert(int i,Object o){ins(i,String.valueOf(o));return this;} public StringBuffer insert(int i,String o){ins(i,o);return this;}
+ public StringBuffer insert(int i,char[] o){ins(i,String.valueOf(o));return this;} public StringBuffer insert(int i,boolean o){ins(i,String.valueOf(o));return this;}
+ public StringBuffer insert(int i,char o){ins(i,String.valueOf(o));return this;} public StringBuffer insert(int i,int o){ins(i,String.valueOf(o));return this;}
+ public StringBuffer insert(int i,long o){ins(i,String.valueOf(o));return this;} public StringBuffer insert(int i,float o){ins(i,String.valueOf(o));return this;}
+ public StringBuffer insert(int i,double o){ins(i,String.valueOf(o));return this;} public StringBuffer reverse(){rev();return this;}
+}
+//// java/lang/StringBuilder.java
+package java.lang;
+public final class StringBuilder extends AbstractStringBuilder {
+ public StringBuilder(){set("");} public StringBuilder(int n){set("");} public StringBuilder(String s){set(s.toString());}
+ public StringBuilder append(Object o){add(String.valueOf(o));return this;} public StringBuilder append(String s){add(s);return this;}
+ public StringBuilder append(char[] c){add(String.valueOf(c));return this;}
+ public StringBuilder append(boolean b){add(b?"true":"false");return this;} public StringBuilder append(char c){addc(c);return this;}
+ public StringBuilder append(int i){addi(i);return this;} public StringBuilder append(long i){add(String.valueOf(i));return this;}
+ public StringBuilder append(float i){add(String.valueOf(i));return this;} public StringBuilder append(double i){add(String.valueOf(i));return this;}
+ public StringBuilder insert(int i,String o){ins(i,o);return this;} public StringBuilder reverse(){rev();return this;}
+ public StringBuilder deleteCharAt(int i){del(i,i+1);return this;} public StringBuilder delete(int a,int b){del(a,b);return this;}
+}
+//// java/lang/Number.java
+package java.lang;
+public abstract class Number{public abstract int intValue();public abstract long longValue();public abstract float floatValue();public abstract double doubleValue();public byte byteValue(){return (byte)intValue();}public short shortValue(){return (short)intValue();}}
+//// java/lang/Integer.java
+package java.lang;
+public final class Integer extends Number {
+ public static final int MIN_VALUE=0x80000000,MAX_VALUE=0x7fffffff; private final int v;
+ public Integer(int i){v=i;} public Integer(String s){v=parseInt(s,10);}
+ public int intValue(){return v;} public long longValue(){return v;} public float floatValue(){return v;} public double doubleValue(){return v;}
+ public int hashCode(){return v;} public boolean equals(Object o){return o instanceof Integer&&((Integer)o).v==v;} public String toString(){return String.valueOf(v);}
+ public static native String toString(int i,int r); public static String toString(int i){return String.valueOf(i);}
+ public static String toHexString(int i){return un(i,16);} public static String toOctalString(int i){return un(i,8);} public static String toBinaryString(int i){return un(i,2);}
+ private static native String un(int i,int r);
+ public static int parseInt(String s) throws NumberFormatException{return parseInt(s,10);}
+ public static int parseInt(String s,int r) throws NumberFormatException{long l=Long.parseLong(s,r);if(l<MIN_VALUE||l>MAX_VALUE)throw new NumberFormatException(s);return (int)l;}
+ public static Integer valueOf(String s){return new Integer(parseInt(s,10));} public static Integer valueOf(String s,int r){return new Integer(parseInt(s,r));} public static Integer valueOf(int i){return new Integer(i);}
+}
+//// java/lang/Long.java
+package java.lang;
+public final class Long extends Number {
+ public static final long MIN_VALUE=0x8000000000000000L,MAX_VALUE=0x7fffffffffffffffL; private final long v;
+ public Long(long i){v=i;} public Long(String s){v=parseLong(s,10);}
+ public int intValue(){return (int)v;} public long longValue(){return v;} public float floatValue(){return v;} public double doubleValue(){return v;}
+ public int hashCode(){return (int)(v^(v>>>32));} public boolean equals(Object o){return o instanceof Long&&((Long)o).v==v;} public String toString(){return String.valueOf(v);}
+ public static native String toString(long i,int r); public static String toString(long i){return String.valueOf(i);}
+ public static long parseLong(String s) throws NumberFormatException{return parseLong(s,10);}
+ public static long parseLong(String s,int r) throws NumberFormatException{
+  if(s==null||s.length()==0)throw new NumberFormatException(s); int i=0;boolean n=false; if(s.charAt(0)=='-'){n=true;i=1;if(s.length()==1)throw new NumberFormatException(s);}
+  long a=0; for(;i<s.length();i++){int d=Character.digit(s.charAt(i),r); if(d<0)throw new NumberFormatException(s); a=a*r+d;} return n?-a:a;}
+ public static Long valueOf(long l){return new Long(l);}
+}
+//// java/lang/Short.java
+package java.lang;
+public final class Short{public static final short MIN_VALUE=-32768,MAX_VALUE=32767;private final short v;public Short(short s){v=s;}public short shortValue(){return v;}
+ public int hashCode(){return v;}public boolean equals(Object o){return o instanceof Short&&((Short)o).v==v;}public String toString(){return String.valueOf((int)v);}
+ public static short parseShort(String s){return parseShort(s,10);}public static short parseShort(String s,int r){int i=Integer.parseInt(s,r);if(i<-32768||i>32767)throw new NumberFormatException(s);return (short)i;}}
+//// java/lang/Byte.java
+package java.lang;
+public final class Byte{public static final byte MIN_VALUE=-128,MAX_VALUE=127;private final byte v;public Byte(byte s){v=s;}public byte byteValue(){return v;}
+ public int hashCode(){return v;}public boolean equals(Object o){return o instanceof Byte&&((Byte)o).v==v;}public String toString(){return String.valueOf((int)v);}
+ public static byte parseByte(String s){return parseByte(s,10);}public static byte parseByte(String s,int r){int i=Integer.parseInt(s,r);if(i<-128||i>127)throw new NumberFormatException(s);return (byte)i;}}
+//// java/lang/Boolean.java
+package java.lang;
+public final class Boolean{public static final Boolean TRUE=new Boolean(true),FALSE=new Boolean(false);private final boolean v;public Boolean(boolean b){v=b;}public boolean booleanValue(){return v;}
+ public int hashCode(){return v?1231:1237;}public boolean equals(Object o){return o instanceof Boolean&&((Boolean)o).v==v;}public String toString(){return v?"true":"false";}}
+//// java/lang/Character.java
+package java.lang;
+public final class Character{public static final int MIN_RADIX=2,MAX_RADIX=36;public static final char MIN_VALUE=0,MAX_VALUE=0xffff;private final char v;public Character(char c){v=c;}public char charValue(){return v;}
+ public int hashCode(){return v;}public boolean equals(Object o){return o instanceof Character&&((Character)o).v==v;}public String toString(){return String.valueOf(v);}
+ public static boolean isDigit(char c){return c>='0'&&c<='9';}
+ public static boolean isLowerCase(char c){return toUpperCase(c)!=c;} public static boolean isUpperCase(char c){return toLowerCase(c)!=c;}
+ public static native char toLowerCase(char c); public static native char toUpperCase(char c);
+ public static int digit(char c,int r){int d=c>='0'&&c<='9'?c-'0':c>='a'&&c<='z'?c-'a'+10:c>='A'&&c<='Z'?c-'A'+10:-1;return d<r?d:-1;}}
+//// java/lang/Float.java
+package java.lang;
+public final class Float extends Number{public static final float POSITIVE_INFINITY=1f/0f,NEGATIVE_INFINITY=-1f/0f,NaN=0f/0f,MAX_VALUE=3.4028235e+38f,MIN_VALUE=1.4e-45f;private final float v;
+ public Float(float f){v=f;}public Float(double f){v=(float)f;}public Float(String s){v=parseFloat(s);}
+ public int intValue(){return (int)v;}public long longValue(){return (long)v;}public float floatValue(){return v;}public double doubleValue(){return v;}
+ public boolean isNaN(){return v!=v;}public static boolean isNaN(float f){return f!=f;}public static boolean isInfinite(float f){return f==POSITIVE_INFINITY||f==NEGATIVE_INFINITY;}
+ public int hashCode(){return floatToIntBits(v);}public boolean equals(Object o){return o instanceof Float&&floatToIntBits(((Float)o).v)==floatToIntBits(v);}public String toString(){return String.valueOf(v);}
+ public static String toString(float f){return String.valueOf(f);}public static Float valueOf(String s){return new Float(s);}
+ public static float parseFloat(String s){return (float)Double.parseDouble(s);}public static native int floatToIntBits(float f);public static native float intBitsToFloat(int i);}
+//// java/lang/Double.java
+package java.lang;
+public final class Double extends Number{public static final double POSITIVE_INFINITY=1d/0d,NEGATIVE_INFINITY=-1d/0d,NaN=0d/0d,MAX_VALUE=1.7976931348623157e308,MIN_VALUE=4.9e-324;private final double v;
+ public Double(double f){v=f;}public Double(String s){v=parseDouble(s);}
+ public int intValue(){return (int)v;}public long longValue(){return (long)v;}public float floatValue(){return (float)v;}public double doubleValue(){return v;}
+ public boolean isNaN(){return v!=v;}public static boolean isNaN(double f){return f!=f;}public static boolean isInfinite(double f){return f==POSITIVE_INFINITY||f==NEGATIVE_INFINITY;}
+ public int hashCode(){long l=doubleToLongBits(v);return (int)(l^(l>>>32));}public boolean equals(Object o){return o instanceof Double&&((Double)o).v==v;}public String toString(){return String.valueOf(v);}
+ public static String toString(double f){return String.valueOf(f);}public static Double valueOf(String s){return new Double(s);}
+ public static double parseDouble(String s){double d=num(s.trim());if(d!=d)throw new NumberFormatException(s);return d;}private static native double num(String s);
+ public static native long doubleToLongBits(double d);public static native double longBitsToDouble(long l);}
+//// java/lang/Math.java
+package java.lang;
+public final class Math{public static final double PI=3.141592653589793,E=2.718281828459045;
+ public static int abs(int a){return a<0?-a:a;}public static long abs(long a){return a<0?-a:a;}public static float abs(float a){return a<=0?0f-a:a;}public static double abs(double a){return a<=0?0d-a:a;}
+ public static int min(int a,int b){return a<b?a:b;}public static int max(int a,int b){return a>b?a:b;}public static long min(long a,long b){return a<b?a:b;}public static long max(long a,long b){return a>b?a:b;}
+ public static float min(float a,float b){return a<b?a:b;}public static float max(float a,float b){return a>b?a:b;}public static double min(double a,double b){return a<b?a:b;}public static double max(double a,double b){return a>b?a:b;}
+ public static native double sin(double a);public static native double cos(double a);public static native double tan(double a);public static native double sqrt(double a);public static native double ceil(double a);public static native double floor(double a);
+ public static native double atan2(double a,double b);public static native double pow(double a,double b);public static native double random();
+ public static double toRadians(double a){return a/180.0*PI;}public static double toDegrees(double a){return a*180.0/PI;}}
+//// java/lang/System.java
+package java.lang;
+public final class System{public static final java.io.PrintStream out=new java.io.PrintStream(new pf.Log()),err=out;
+ public static native long currentTimeMillis();public static native long nanoTime();public static native void arraycopy(Object a,int b,Object c,int d,int n);public static native int identityHashCode(Object o);
+ public static native String getProperty(String k);public static void exit(int n){pf.Host.exit();}public static void gc(){}}
+//// java/lang/Runtime.java
+package java.lang;
+public class Runtime{private static final Runtime r=new Runtime();private Runtime(){}public static Runtime getRuntime(){return r;}
+ public void exit(int n){pf.Host.exit();}public long freeMemory(){return 6000000L+(System.currentTimeMillis()&4095);}public long totalMemory(){return 8000000L;}public void gc(){}}
+//// java/lang/Thread.java
+package java.lang;
+public class Thread implements Runnable{public static final int MIN_PRIORITY=1,NORM_PRIORITY=5,MAX_PRIORITY=10;
+ private Runnable r;private String n;private int p=5;private static int c;boolean alive;
+ public Thread(){this(null,"Thread-"+c++);}public Thread(Runnable r){this(r,"Thread-"+c++);}public Thread(String n){this(null,n);}public Thread(Runnable r,String n){this.r=r;this.n=n;}
+ public void run(){if(r!=null)r.run();}
+ private void go(){try{run();}catch(Throwable t){pf.Host.died(t);}finally{alive=false;synchronized(this){notifyAll();}}}
+ public synchronized void start(){if(alive)throw new IllegalThreadStateException();alive=true;start0();}
+ private native void start0();public static native Thread currentThread();public static native void sleep(long ms) throws InterruptedException;public static native void yield();
+ public native void interrupt();public static native boolean interrupted();public native boolean isInterrupted();public final boolean isAlive(){return alive;}
+ public final synchronized void join() throws InterruptedException{while(alive)wait(0L);}public final synchronized void join(long ms) throws InterruptedException{if(alive)wait(ms);}
+ public final void setPriority(int p){this.p=p;}public final int getPriority(){return p;}public final String getName(){return n;}public final void setName(String s){n=s;}public final void setDaemon(boolean b){}
+ public static native int activeCount();public String toString(){return "Thread["+n+","+p+"]";}}
+//// java/lang/Throwable.java
+package java.lang;
+public class Throwable{private String m;private Throwable c;public Throwable(){}public Throwable(String s){m=s;}public Throwable(String s,Throwable t){m=s;c=t;}public Throwable(Throwable t){c=t;}
+ public String getMessage(){return m;}public String getLocalizedMessage(){return m;}public Throwable getCause(){return c;}public Throwable initCause(Throwable t){c=t;return this;}
+ public String toString(){String s=getClass().getName(),q=getMessage();return q==null?s:s+": "+q;}public void printStackTrace(){pf.Host.trace(this);}}
+//// java/lang/ref/Reference.java
+package java.lang.ref; public abstract class Reference{private Object o;Reference(Object x){o=x;}public Object get(){return o;}public void clear(){o=null;}}
+//// java/lang/ref/WeakReference.java
+package java.lang.ref; public class WeakReference extends Reference{public WeakReference(Object x){super(x);}}
+//// java/util/Enumeration.java
+package java.util; public interface Enumeration{boolean hasMoreElements();Object nextElement();}
+//// java/util/Vector.java
+package java.util;
+public class Vector{protected Object[] elementData;protected int elementCount,capacityIncrement;
+ public Vector(){this(10);}public Vector(int n){this(n,0);}public Vector(int n,int i){if(n<0)throw new IllegalArgumentException();elementData=new Object[n];capacityIncrement=i;}
+ public void copyInto(Object[] a){System.arraycopy(elementData,0,a,0,elementCount);}public void trimToSize(){}
+ public void ensureCapacity(int n){if(n>elementData.length){int m=capacityIncrement>0?elementData.length+capacityIncrement:elementData.length*2+1;if(m<n)m=n;Object[] a=new Object[m];System.arraycopy(elementData,0,a,0,elementCount);elementData=a;}}
+ public void setSize(int n){ensureCapacity(n);for(int i=n;i<elementCount;i++)elementData[i]=null;elementCount=n;}
+ public int capacity(){return elementData.length;}public int size(){return elementCount;}public boolean isEmpty(){return elementCount==0;}
+ public Enumeration elements(){return new Each(this);}public boolean contains(Object o){return indexOf(o,0)>=0;}public int indexOf(Object o){return indexOf(o,0);}
+ public int indexOf(Object o,int f){for(int i=f;i<elementCount;i++)if(o==null?elementData[i]==null:o.equals(elementData[i]))return i;return -1;}
+ public int lastIndexOf(Object o){return lastIndexOf(o,elementCount-1);}public int lastIndexOf(Object o,int f){for(int i=f;i>=0;i--)if(o==null?elementData[i]==null:o.equals(elementData[i]))return i;return -1;}
+ private void ck(int i,int n){if(i<0||i>=n)throw new ArrayIndexOutOfBoundsException(i);}
+ public Object elementAt(int i){ck(i,elementCount);return elementData[i];}public Object firstElement(){if(elementCount==0)throw new NoSuchElementException();return elementData[0];}public Object lastElement(){if(elementCount==0)throw new NoSuchElementException();return elementData[elementCount-1];}
+ public void setElementAt(Object o,int i){ck(i,elementCount);elementData[i]=o;}public void removeElementAt(int i){ck(i,elementCount);System.arraycopy(elementData,i+1,elementData,i,elementCount-i-1);elementData[--elementCount]=null;}
+ public void insertElementAt(Object o,int i){ck(i,elementCount+1);ensureCapacity(elementCount+1);System.arraycopy(elementData,i,elementData,i+1,elementCount-i);elementData[i]=o;elementCount++;}
+ public void addElement(Object o){ensureCapacity(elementCount+1);elementData[elementCount++]=o;}public boolean removeElement(Object o){int i=indexOf(o,0);if(i<0)return false;removeElementAt(i);return true;}
+ public void removeAllElements(){for(int i=0;i<elementCount;i++)elementData[i]=null;elementCount=0;}
+ public String toString(){StringBuffer b=new StringBuffer("[");for(int i=0;i<elementCount;i++){if(i>0)b.append(", ");b.append(elementData[i]);}return b.append("]").toString();}}
+//// java/util/Each.java
+package java.util; class Each implements Enumeration{Vector v;int i;Each(Vector v){this.v=v;}public boolean hasMoreElements(){return i<v.elementCount;}public Object nextElement(){if(i>=v.elementCount)throw new NoSuchElementException();return v.elementData[i++];}}
+//// java/util/Stack.java
+package java.util; public class Stack extends Vector{public Stack(){}public Object push(Object o){addElement(o);return o;}public Object pop(){Object o=peek();removeElementAt(elementCount-1);return o;}public Object peek(){if(elementCount==0)throw new EmptyStackException();return elementData[elementCount-1];}public boolean empty(){return elementCount==0;}public int search(Object o){int i=lastIndexOf(o);return i>=0?elementCount-i:-1;}}
+//// java/util/Hashtable.java
+package java.util;
+public class Hashtable{private Object[] k,v;private int[] h,nx,b;private int n,free,used;
+ public Hashtable(){this(11);}public Hashtable(int c){if(c<0)throw new IllegalArgumentException();init(Math.max(8,c));}
+ private void init(int c){k=new Object[c];v=new Object[c];h=new int[c];nx=new int[c];b=new int[c*2+1];n=0;used=0;free=0;}
+ public int size(){return n;}public boolean isEmpty(){return n==0;}public Enumeration keys(){return new HEach(k,used);}public Enumeration elements(){return new HEach(v,used);}
+ public boolean contains(Object o){if(o==null)throw new NullPointerException();for(int i=0;i<used;i++)if(v[i]!=null&&v[i].equals(o))return true;return false;}
+ private int find(Object o){int c=o.hashCode();for(int i=b[(c&0x7fffffff)%b.length];i>0;i=nx[i-1])if(h[i-1]==c&&k[i-1].equals(o))return i-1;return -1;}
+ public boolean containsKey(Object o){return find(o)>=0;}public Object get(Object o){int i=find(o);return i<0?null:v[i];}
+ protected void rehash(){Object[] a=k,c=v;int u=used;init(a.length*2+1);for(int i=0;i<u;i++)if(a[i]!=null)put(a[i],c[i]);}
+ public Object put(Object o,Object x){if(x==null)throw new NullPointerException();int i=find(o);if(i>=0){Object q=v[i];v[i]=x;return q;}
+  int e;if(free>0){e=free-1;free=nx[e];}else{if(used==k.length)rehash();e=used++;}int c=o.hashCode(),s=(c&0x7fffffff)%b.length;k[e]=o;v[e]=x;h[e]=c;nx[e]=b[s];b[s]=e+1;n++;return null;}
+ public Object remove(Object o){int c=o.hashCode(),s=(c&0x7fffffff)%b.length,p=0;for(int i=b[s];i>0;p=i,i=nx[i-1])if(h[i-1]==c&&k[i-1].equals(o)){if(p==0)b[s]=nx[i-1];else nx[p-1]=nx[i-1];Object q=v[i-1];k[i-1]=null;v[i-1]=null;nx[i-1]=free;free=i;n--;return q;}return null;}
+ public void clear(){init(k.length);}
+ public String toString(){StringBuffer q=new StringBuffer("{");boolean f=true;for(int i=0;i<used;i++)if(k[i]!=null){if(!f)q.append(", ");f=false;q.append(k[i]).append('=').append(v[i]);}return q.append("}").toString();}}
+//// java/util/HEach.java
+package java.util; class HEach implements Enumeration{Object[] a;int i,n;HEach(Object[] a,int n){this.a=a;this.n=n;}public boolean hasMoreElements(){while(i<n&&a[i]==null)i++;return i<n;}public Object nextElement(){if(!hasMoreElements())throw new NoSuchElementException();return a[i++];}}
+//// java/util/Random.java
+package java.util;
+public class Random{public Random(){this(System.currentTimeMillis()^pf.Host.seed());}public Random(long s){setSeed(s);}public native void setSeed(long s);protected native int next(int b);
+ public int nextInt(){return next(32);}public int nextInt(int n){if(n<=0)throw new IllegalArgumentException();if((n&-n)==n)return (int)((n*(long)next(31))>>31);int b,v;do{b=next(31);v=b%n;}while(b-v+(n-1)<0);return v;}
+ public long nextLong(){return ((long)next(32)<<32)+next(32);}public boolean nextBoolean(){return next(1)!=0;}public float nextFloat(){return next(24)/(float)(1<<24);}public double nextDouble(){return (((long)next(26)<<27)+next(27))/(double)(1L<<53);}}
+//// java/util/Date.java
+package java.util; public class Date{private long t;public Date(){t=System.currentTimeMillis();}public Date(long l){t=l;}public long getTime(){return t;}public void setTime(long l){t=l;}public boolean equals(Object o){return o instanceof Date&&((Date)o).t==t;}public int hashCode(){return (int)t;}public String toString(){return pf.Host.date(t);}}
+//// java/util/TimeZone.java
+package java.util; public class TimeZone{private String id;private int off;static TimeZone d;TimeZone(String i,int o){id=i;off=o;}public static TimeZone getDefault(){if(d==null)d=new TimeZone("LOCAL",pf.Host.zone());return d;}public static TimeZone getTimeZone(String s){return s.equals("GMT")||s.equals("UTC")?new TimeZone("GMT",0):getDefault();}public int getRawOffset(){return off;}public boolean useDaylightTime(){return false;}public String getID(){return id;}public int getOffset(int e,int y,int m,int d,int w,int ms){return off;}public static String[] getAvailableIDs(){return new String[]{"GMT","LOCAL"};}}
+//// java/util/Calendar.java
+package java.util;
+public class Calendar{public static final int YEAR=1,MONTH=2,DATE=5,DAY_OF_MONTH=5,DAY_OF_YEAR=6,DAY_OF_WEEK=7,AM_PM=9,HOUR=10,HOUR_OF_DAY=11,MINUTE=12,SECOND=13,MILLISECOND=14,SUNDAY=1,MONDAY=2,TUESDAY=3,WEDNESDAY=4,THURSDAY=5,FRIDAY=6,SATURDAY=7,JANUARY=0,FEBRUARY=1,MARCH=2,APRIL=3,MAY=4,JUNE=5,JULY=6,AUGUST=7,SEPTEMBER=8,OCTOBER=9,NOVEMBER=10,DECEMBER=11,AM=0,PM=1;
+ private long t=System.currentTimeMillis();private TimeZone z=TimeZone.getDefault();protected Calendar(){}
+ public static Calendar getInstance(){return new Calendar();}public static Calendar getInstance(TimeZone q){Calendar c=new Calendar();c.z=q;return c;}
+ public final Date getTime(){return new Date(t);}public final void setTime(Date d){t=d.getTime();}protected long getTimeInMillis(){return t;}protected void setTimeInMillis(long l){t=l;}
+ public final int get(int f){return pf.Host.cal(t+z.getRawOffset(),f);}public final void set(int f,int v){t=pf.Host.calSet(t+z.getRawOffset(),f,v)-z.getRawOffset();}
+ public TimeZone getTimeZone(){return z;}public void setTimeZone(TimeZone q){z=q;}public boolean before(Object o){return o instanceof Calendar&&t<((Calendar)o).t;}public boolean after(Object o){return o instanceof Calendar&&t>((Calendar)o).t;}public boolean equals(Object o){return o instanceof Calendar&&t==((Calendar)o).t;}public int hashCode(){return (int)t;}}
+//// java/util/TimerTask.java
+package java.util; public abstract class TimerTask implements Runnable{long at,per;boolean off,fixed;protected TimerTask(){}public abstract void run();public boolean cancel(){boolean b=!off;off=true;return b;}public long scheduledExecutionTime(){return at;}}
+//// java/util/Timer.java
+package java.util;
+public class Timer{private TT t=new TT();public Timer(){t.start();}public Timer(boolean d){t.start();}
+ public void schedule(TimerTask k,long d){add(k,System.currentTimeMillis()+d,0,false);}public void schedule(TimerTask k,long d,long p){add(k,System.currentTimeMillis()+d,p,false);}public void schedule(TimerTask k,Date d){add(k,d.getTime(),0,false);}public void schedule(TimerTask k,Date d,long p){add(k,d.getTime(),p,false);}
+ public void scheduleAtFixedRate(TimerTask k,long d,long p){add(k,System.currentTimeMillis()+d,p,true);}public void scheduleAtFixedRate(TimerTask k,Date d,long p){add(k,d.getTime(),p,true);}
+ private void add(TimerTask k,long at,long p,boolean f){if(t.dead||k.off)throw new IllegalStateException();k.at=at;k.per=p;k.fixed=f;synchronized(t.q){t.q.addElement(k);t.q.notify();}}public void cancel(){synchronized(t.q){t.dead=true;t.q.removeAllElements();t.q.notify();}}}
+//// java/util/TT.java
+package java.util;
+class TT extends Thread{Vector q=new Vector();boolean dead;
+ public void run(){while(true){TimerTask k=null;try{synchronized(q){while(!dead&&q.size()==0)q.wait();if(dead)return;for(int i=q.size()-1;i>=0;i--){TimerTask x=(TimerTask)q.elementAt(i);if(x.off)q.removeElementAt(i);else if(k==null||x.at<=k.at)k=x;}if(k==null)continue;long w=k.at-System.currentTimeMillis();if(w>0){q.wait(w);continue;}
+  if(k.per>0){k.at=k.fixed?k.at+k.per:System.currentTimeMillis()+k.per;}else{q.removeElement(k);k.off=true;}}k.run();Thread.yield();}catch(InterruptedException e){}}}}
+//// java/io/InputStream.java
+package java.io;
+public abstract class InputStream{public abstract int read() throws IOException;public int read(byte[] b) throws IOException{return read(b,0,b.length);}
+ public int read(byte[] b,int o,int n) throws IOException{if(n==0)return 0;int c=read();if(c<0)return -1;b[o]=(byte)c;int i=1;for(;i<n;i++){c=read();if(c<0)break;b[o+i]=(byte)c;}return i;}
+ public long skip(long n) throws IOException{long i=0;while(i<n&&read()>=0)i++;return i;}public int available() throws IOException{return 0;}public void close() throws IOException{}public void mark(int n){}public void reset() throws IOException{throw new IOException("mark/reset");}public boolean markSupported(){return false;}}
+//// java/io/OutputStream.java
+package java.io;
+public abstract class OutputStream{public abstract void write(int b) throws IOException;public void write(byte[] b) throws IOException{write(b,0,b.length);}public void write(byte[] b,int o,int n) throws IOException{for(int i=0;i<n;i++)write(b[o+i]);}public void flush() throws IOException{}public void close() throws IOException{}}
+//// java/io/ByteArrayInputStream.java
+package java.io;
+public class ByteArrayInputStream extends InputStream{protected byte[] buf;protected int pos,mark,count;public ByteArrayInputStream(byte[] b){buf=b;count=b.length;}public ByteArrayInputStream(byte[] b,int o,int n){buf=b;pos=mark=o;count=Math.min(o+n,b.length);}
+ public int read(){return pos<count?buf[pos++]&255:-1;}public int read(byte[] b,int o,int n){if(o<0||n<0||o+n>b.length)throw new IndexOutOfBoundsException();if(pos>=count)return -1;if(n>count-pos)n=count-pos;if(n<=0)return 0;System.arraycopy(buf,pos,b,o,n);pos+=n;return n;}
+ public long skip(long n){if(n>count-pos)n=count-pos;if(n<0)return 0;pos+=(int)n;return n;}public int available(){return count-pos;}public boolean markSupported(){return true;}public void mark(int n){mark=pos;}public void reset(){pos=mark;}public void close(){}}
+//// java/io/ByteArrayOutputStream.java
+package java.io;
+public class ByteArrayOutputStream extends OutputStream{protected byte[] buf;protected int count;public ByteArrayOutputStream(){this(32);}public ByteArrayOutputStream(int n){buf=new byte[n];}
+ private void room(int n){if(n>buf.length){byte[] b=new byte[Math.max(buf.length*2,n)];System.arraycopy(buf,0,b,0,count);buf=b;}}
+ public void write(int b){room(count+1);buf[count++]=(byte)b;}public void write(byte[] b,int o,int n){room(count+n);System.arraycopy(b,o,buf,count,n);count+=n;}public void reset(){count=0;}public byte[] toByteArray(){byte[] b=new byte[count];System.arraycopy(buf,0,b,0,count);return b;}public int size(){return count;}public String toString(){return new String(buf,0,count);}public void close(){}}
+//// java/io/DataInput.java
+package java.io; public interface DataInput{void readFully(byte[] b) throws IOException;void readFully(byte[] b,int o,int n) throws IOException;int skipBytes(int n) throws IOException;boolean readBoolean() throws IOException;byte readByte() throws IOException;int readUnsignedByte() throws IOException;short readShort() throws IOException;int readUnsignedShort() throws IOException;char readChar() throws IOException;int readInt() throws IOException;long readLong() throws IOException;float readFloat() throws IOException;double readDouble() throws IOException;String readUTF() throws IOException;}
+//// java/io/DataOutput.java
+package java.io; public interface DataOutput{void write(int b) throws IOException;void write(byte[] b) throws IOException;void write(byte[] b,int o,int n) throws IOException;void writeBoolean(boolean v) throws IOException;void writeByte(int v) throws IOException;void writeShort(int v) throws IOException;void writeChar(int v) throws IOException;void writeInt(int v) throws IOException;void writeLong(long v) throws IOException;void writeFloat(float v) throws IOException;void writeDouble(double v) throws IOException;void writeChars(String s) throws IOException;void writeUTF(String s) throws IOException;}
+//// java/io/DataInputStream.java
+package java.io;
+public class DataInputStream extends InputStream implements DataInput{protected InputStream in;public DataInputStream(InputStream i){in=i;}
+ public int read() throws IOException{return in.read();}public final int read(byte[] b) throws IOException{return in.read(b,0,b.length);}public final int read(byte[] b,int o,int n) throws IOException{return in.read(b,o,n);}
+ public final void readFully(byte[] b) throws IOException{readFully(b,0,b.length);}public final void readFully(byte[] b,int o,int n) throws IOException{while(n>0){int c=in.read(b,o,n);if(c<0)throw new EOFException();o+=c;n-=c;}}
+ public final int skipBytes(int n) throws IOException{return (int)in.skip(n);}private int u() throws IOException{int c=in.read();if(c<0)throw new EOFException();return c;}
+ public final boolean readBoolean() throws IOException{return u()!=0;}public final byte readByte() throws IOException{return (byte)u();}public final int readUnsignedByte() throws IOException{return u();}
+ public final short readShort() throws IOException{int a=u();return (short)(a<<8|u());}public final int readUnsignedShort() throws IOException{int a=u();return a<<8|u();}public final char readChar() throws IOException{int a=u();return (char)(a<<8|u());}
+ public final int readInt() throws IOException{int a=u(),b=u(),c=u();return a<<24|b<<16|c<<8|u();}public final long readLong() throws IOException{long a=readInt();return a<<32|(readInt()&0xffffffffL);}
+ public final float readFloat() throws IOException{return Float.intBitsToFloat(readInt());}public final double readDouble() throws IOException{return Double.longBitsToDouble(readLong());}
+ public final String readUTF() throws IOException{return readUTF(this);}public static final String readUTF(DataInput d) throws IOException{int n=d.readUnsignedShort();byte[] b=new byte[n];d.readFully(b,0,n);return pf.Host.mutf(b);}
+ public long skip(long n) throws IOException{return in.skip(n);}public int available() throws IOException{return in.available();}public void close() throws IOException{in.close();}public void mark(int n){in.mark(n);}public void reset() throws IOException{in.reset();}public boolean markSupported(){return in.markSupported();}}
+//// java/io/DataOutputStream.java
+package java.io;
+public class DataOutputStream extends OutputStream implements DataOutput{protected OutputStream out;protected int written;public DataOutputStream(OutputStream o){out=o;}
+ public void write(int b) throws IOException{out.write(b);written++;}public void write(byte[] b,int o,int n) throws IOException{out.write(b,o,n);written+=n;}public void flush() throws IOException{out.flush();}public void close() throws IOException{out.close();}public final int size(){return written;}
+ public final void writeBoolean(boolean v) throws IOException{write(v?1:0);}public final void writeByte(int v) throws IOException{write(v);}public final void writeShort(int v) throws IOException{write(v>>8);write(v);}public final void writeChar(int v) throws IOException{write(v>>8);write(v);}
+ public final void writeInt(int v) throws IOException{write(v>>24);write(v>>16);write(v>>8);write(v);}public final void writeLong(long v) throws IOException{writeInt((int)(v>>32));writeInt((int)v);}public final void writeFloat(float v) throws IOException{writeInt(Float.floatToIntBits(v));}public final void writeDouble(double v) throws IOException{writeLong(Double.doubleToLongBits(v));}
+ public final void writeChars(String s) throws IOException{for(int i=0;i<s.length();i++)writeChar(s.charAt(i));}public final void writeUTF(String s) throws IOException{byte[] b=pf.Host.toMutf(s);if(b.length>65535)throw new UTFDataFormatException();writeShort(b.length);write(b,0,b.length);}}
+//// java/io/PrintStream.java
+package java.io;
+public class PrintStream extends OutputStream{protected OutputStream out;public PrintStream(OutputStream o){out=o;}public void write(int b){try{out.write(b);}catch(IOException e){}}public void write(byte[] b,int o,int n){try{out.write(b,o,n);}catch(IOException e){}}public void flush(){}public void close(){}public boolean checkError(){return false;}
+ public void print(String s){byte[] b=String.valueOf(s).getBytes();write(b,0,b.length);}public void print(Object o){print(String.valueOf(o));}public void print(int i){print(String.valueOf(i));}public void print(long i){print(String.valueOf(i));}public void print(char i){print(String.valueOf(i));}public void print(char[] i){print(String.valueOf(i));}public void print(boolean i){print(String.valueOf(i));}public void print(float i){print(String.valueOf(i));}public void print(double i){print(String.valueOf(i));}
+ public void println(){write(10);}public void println(String s){print(s);println();}public void println(Object s){print(s);println();}public void println(int s){print(s);println();}public void println(long s){print(s);println();}public void println(char s){print(s);println();}public void println(char[] s){print(s);println();}public void println(boolean s){print(s);println();}public void println(float s){print(s);println();}public void println(double s){print(s);println();}}
+//// java/io/Reader.java
+package java.io;
+public abstract class Reader{protected Object lock=this;protected Reader(){}protected Reader(Object o){}public int read() throws IOException{char[] c=new char[1];return read(c,0,1)<0?-1:c[0];}public int read(char[] c) throws IOException{return read(c,0,c.length);}public abstract int read(char[] c,int o,int n) throws IOException;public long skip(long n) throws IOException{long i=0;while(i<n&&read()>=0)i++;return i;}public boolean ready() throws IOException{return false;}public boolean markSupported(){return false;}public void mark(int n) throws IOException{throw new IOException();}public void reset() throws IOException{throw new IOException();}public abstract void close() throws IOException;}
+//// java/io/InputStreamReader.java
+package java.io;
+public class InputStreamReader extends Reader{private InputStream in;private int m;public InputStreamReader(InputStream i){in=i;}public InputStreamReader(InputStream i,String e) throws UnsupportedEncodingException{in=i;e=e.toUpperCase();m=e.startsWith("UTF-8")||e.equals("UTF8")?1:e.startsWith("UTF-16LE")?3:e.startsWith("UTF-16")||e.startsWith("UCS")||e.startsWith("ISO-10646")?2:0;}
+ public int read() throws IOException{int a=in.read();if(a<0)return -1;if(m==1){if(a<128)return a;if((a&0xE0)==0xC0)return (a&31)<<6|in.read()&63;int b=in.read();return (a&15)<<12|(b&63)<<6|in.read()&63;}if(m>1){int b=in.read();return b<0?-1:m==2?a<<8|b:b<<8|a;}return a;}
+ public int read(char[] c,int o,int n) throws IOException{int i=0;for(;i<n;i++){int q=read();if(q<0)break;c[o+i]=(char)q;}return i==0&&n>0?-1:i;}public boolean ready() throws IOException{return in.available()>0;}public void close() throws IOException{in.close();}}
+//// java/io/Writer.java
+package java.io;
+public abstract class Writer{protected Object lock=this;protected Writer(){}public void write(int c) throws IOException{write(new char[]{(char)c},0,1);}public void write(char[] c) throws IOException{write(c,0,c.length);}public abstract void write(char[] c,int o,int n) throws IOException;public void write(String s) throws IOException{write(s,0,s.length());}public void write(String s,int o,int n) throws IOException{write(s.substring(o,o+n).toCharArray(),0,n);}public abstract void flush() throws IOException;public abstract void close() throws IOException;}
+//// java/io/OutputStreamWriter.java
+package java.io;
+public class OutputStreamWriter extends Writer{private OutputStream o;private String e;public OutputStreamWriter(OutputStream x){o=x;e="ISO-8859-1";}public OutputStreamWriter(OutputStream x,String q) throws UnsupportedEncodingException{o=x;e=q;}public void write(char[] c,int a,int n) throws IOException{o.write(new String(c,a,n).getBytes(e));}public void flush() throws IOException{o.flush();}public void close() throws IOException{o.close();}}
+//// pf/Log.java
+package pf; public class Log extends java.io.OutputStream{public native void write(int b);public void write(byte[] b,int o,int n){for(int i=0;i<n;i++)write(b[o+i]);}}
+//// pf/Host.java
+package pf;
+public class Host{public static native byte[] resource(String cls,String n);public static native void exit();public static native void died(Throwable t);public static native void trace(Throwable t);public static native long seed();public static native String date(long t);public static native int zone();public static native int cal(long t,int f);public static native long calSet(long t,int f,int v);
+ public static native String mutf(byte[] b);public static native byte[] toMutf(String s);public static native int next();public static native int ea();public static native int eb();public static native int ec();public static native Object eo();public static native void post(int t,int a,int b,int c,Object o);
+ public static native void flush();public static native void idle();public static native void vibrate(int ms);public static native void light(int ms);public static native String prop(String k);public static native int width();public static native int height();public static native void keyboard(String v,int max,int mode);public static native String typed();public static native boolean typing();}
+//// javax/microedition/midlet/MIDlet.java
+package javax.microedition.midlet;
+public abstract class MIDlet{public static MIDlet me;protected MIDlet(){me=this;}protected abstract void startApp() throws MIDletStateChangeException;protected abstract void pauseApp();protected abstract void destroyApp(boolean u) throws MIDletStateChangeException;
+ public final String getAppProperty(String k){return pf.Host.prop(k);}public final void notifyDestroyed(){pf.Host.exit();}public final void notifyPaused(){}public final void resumeRequest(){}public final boolean platformRequest(String u) throws javax.microedition.io.ConnectionNotFoundException{return false;}public final int checkPermission(String p){return 0;}
+ public final void pfStart() throws MIDletStateChangeException{startApp();}public final void pfPause(){pauseApp();}}
+//// javax/microedition/lcdui/PfLoop.java
+package javax.microedition.lcdui;
+public class PfLoop extends Thread{String m;public PfLoop(String s){m=s;}
+ public static void launch(String s){new PfLoop(s).start();}
+ public void run(){try{((javax.microedition.midlet.MIDlet)Class.forName(m).newInstance()).pfStart();}catch(Throwable t){pf.Host.died(t);}
+  while(true)try{int t=pf.Host.next(),a=pf.Host.ea(),b=pf.Host.eb();Object o=pf.Host.eo();Displayable d=Display.cur;
+   if(t==8)((Runnable)o).run();else if(t==9)Display.swap((Displayable)o);else if(t==12)((pf.P)o).event(a);else if(d!=null)switch(t){case 1:d.down(a);break;case 2:d.up(a);break;case 3:d.rep(a);break;case 4:d.ptr(0,a,b);break;case 5:d.ptr(1,a,b);break;case 6:d.ptr(2,a,b);break;case 7:if(o==d&&d.dirty)d.doPaint();break;case 10:d.fire((Command)o);break;case 14:d.typed(pf.Host.typed());break;}
+  }catch(Throwable t){pf.Host.died(t);}}}
+//// javax/microedition/lcdui/Display.java
+package javax.microedition.lcdui;
+public class Display{public static final int LIST_ELEMENT=1,CHOICE_GROUP_ELEMENT=2,ALERT=3,COLOR_BACKGROUND=0,COLOR_FOREGROUND=1,COLOR_HIGHLIGHTED_BACKGROUND=2,COLOR_HIGHLIGHTED_FOREGROUND=3,COLOR_BORDER=4,COLOR_HIGHLIGHTED_BORDER=5;
+ private static Display d;static Displayable cur,want;static Graphics scr;private Display(){}public static Display getDisplay(javax.microedition.midlet.MIDlet m){if(d==null)d=new Display();return d;}
+ public void setCurrent(Displayable x){if(x==null)return;if(x instanceof Alert&&((Alert)x).next==null)((Alert)x).next=want;want=x;pf.Host.post(9,0,0,0,x);}public void setCurrent(Alert a,Displayable n){a.next=n;want=a;pf.Host.post(9,0,0,0,a);}public void setCurrentItem(Item i){}
+ public Displayable getCurrent(){return want;}public void callSerially(Runnable r){pf.Host.post(8,0,0,0,r);}public boolean vibrate(int ms){pf.Host.vibrate(ms);return true;}public boolean flashBacklight(int ms){return true;}
+ public boolean isColor(){return true;}public int numColors(){return 16777216;}public int numAlphaLevels(){return 256;}public int getColor(int k){return k==0||k==3?0:k==2?0xffe14d:0xffffff;}public int getBorderStyle(boolean h){return 0;}public int getBestImageWidth(int t){return 16;}public int getBestImageHeight(int t){return 16;}
+ static void swap(Displayable x){if(x==cur){x.repaintAll();return;}Displayable o=cur;cur=x;if(o!=null)o.gone();x.shown();x.repaintAll();}
+ static Graphics screen(){if(scr==null)scr=Graphics.ofScreen();return scr;}}
+//// javax/microedition/lcdui/Displayable.java
+package javax.microedition.lcdui;
+public abstract class Displayable{String title;Ticker ticker;CommandListener cl;java.util.Vector cmds=new java.util.Vector();boolean dirty,menu;int x0,y0,x1,y1,mi;
+ public String getTitle(){return title;}public void setTitle(String s){title=s;repaintAll();}public Ticker getTicker(){return ticker;}public void setTicker(Ticker t){ticker=t;}
+ public int getWidth(){return pf.Host.width();}public int getHeight(){return pf.Host.height();}public boolean isShown(){return Display.cur==this;}
+ public void addCommand(Command c){if(c!=null&&!cmds.contains(c)){int i=0;while(i<cmds.size()&&((Command)cmds.elementAt(i)).p<=c.p)i++;cmds.insertElementAt(c,i);bar();}}public void removeCommand(Command c){cmds.removeElement(c);bar();}public void setCommandListener(CommandListener l){cl=l;}
+ void bar(){if(Display.cur==this)repaintAll();}protected void sizeChanged(int w,int h){}void shown(){}void gone(){}
+ void repaintAll(){dirt(0,0,pf.Host.width(),pf.Host.height());}
+ void dirt(int x,int y,int w,int h){int r=x+w,b=y+h;if(x<0)x=0;if(y<0)y=0;if(w<=0||h<=0||r<=x||b<=y)return;if(dirty){if(x<x0)x0=x;if(y<y0)y0=y;if(r>x1)x1=r;if(b>y1)y1=b;}else{x0=x;y0=y;x1=r;y1=b;dirty=true;if(Display.cur==this)pf.Host.post(7,0,0,0,this);}}
+ void doPaint(){Graphics g=Display.screen();dirty=false;g.reset(x0,y0,x1-x0,y1-y0);draw(g);if(cmds.size()>0&&!full()||menu){g.reset(0,0,pf.Host.width(),pf.Host.height());soft(g);}pf.Host.flush();}
+ boolean full(){return false;}abstract void draw(Graphics g);
+ Command left(){Command r=right();int n=0;Command f=null;for(int i=0;i<cmds.size();i++){Command c=(Command)cmds.elementAt(i);if(c!=r){n++;if(f==null)f=c;}}return n==1?f:null;}
+ int others(){return cmds.size()-(right()==null?0:1);}
+ Command right(){for(int i=0;i<cmds.size();i++){Command c=(Command)cmds.elementAt(i);if(c.t==2||c.t==3||c.t==6||c.t==7)return c;}return cmds.size()==2?(Command)cmds.elementAt(1):null;}
+ static Font F(){return Font.getFont(0,0,8);}
+ void soft(Graphics g){Font f=F();int W=pf.Host.width(),H=pf.Host.height(),h=f.getHeight()+4;g.setFont(f);
+  if(menu){int n=cmds.size(),q=f.getHeight()+6,y=H-h-n*q;g.setColor(0x202026);g.fillRect(0,y-2,W,n*q+2);for(int i=0;i<n;i++){boolean s=i==mi;if(s){g.setColor(0xffe14d);g.fillRect(0,y+i*q,W,q);}g.setColor(s?0:0xffffff);g.drawString(((Command)cmds.elementAt(i)).l,6,y+i*q+3,20);}}
+  g.setColor(0);g.fillRect(0,H-h,W,h);g.setColor(0xffffff);Command l=left(),r=right();String a=menu?"OK":l!=null?l.l:others()>1?"Menu":null;if(a!=null)g.drawString(a,4,H-h+2,20);if(menu)g.drawString("Batal",W-4,H-h+2,24);else if(r!=null)g.drawString(r.l,W-4,H-h+2,24);}
+ void fire(Command c){if(cl!=null)cl.commandAction(c,this);}
+ boolean menuKey(int k){if(menu){int n=cmds.size();if(k==-1)mi=(mi+n-1)%n;else if(k==-2)mi=(mi+1)%n;else{menu=false;repaintAll();if(k==-6||k==-5){fire((Command)cmds.elementAt(mi));}return true;}repaintAll();return true;}
+  if(cmds.size()==0||full()&&!(this instanceof Screen)&&cl==null)return false;if(k==-6){Command l=left();if(l!=null)fire(l);else if(others()>1){menu=true;mi=0;repaintAll();}else return false;return true;}if(k==-7){Command r=right();if(r==null)return false;fire(r);return true;}return false;}
+ void down(int k){}void up(int k){}void rep(int k){}void typed(String s){}
+ void ptr(int t,int x,int y){}
+ boolean barTap(int t,int x,int y){if(t!=0||cmds.size()==0||full()&&!menu)return false;int h=F().getHeight(),H=pf.Host.height();if(menu){int q=h+6,n=cmds.size(),i=(y-(H-h-4-n*q));if(i>=0&&i<n*q){mi=i/q;menuKey(-5);}else menuKey(x<pf.Host.width()/2&&y>H-h-4?-6:-7);return true;}if(y<H-h-4)return false;return menuKey(x<pf.Host.width()/2?-6:-7);}}
+//// javax/microedition/lcdui/Screen.java
+package javax.microedition.lcdui;
+public abstract class Screen extends Displayable{int sy;Screen(String t){title=t;}boolean full(){return false;}
+ public int getHeight(){return pf.Host.height()-top()-(F().getHeight()+4);}int top(){return title==null&&ticker==null?0:F().getHeight()+6;}
+ void draw(Graphics g){int W=pf.Host.width(),H=pf.Host.height();g.reset(0,0,W,H);g.setColor(0);g.fillRect(0,0,W,H);int t=top();if(t>0){g.setFont(Font.getFont(0,1,8));g.setColor(0xffe14d);g.drawString(title==null?ticker.s:title,4,3,20);}g.reset(0,t,W,getHeight());g.translate(0,t-sy);body(g);g.translate(0,sy-t);}
+ abstract void body(Graphics g);abstract void key(int k);void down(int k){if(!menuKey(k))key(k);}void rep(int k){if(!menu)key(k);}void ptr(int t,int x,int y){if(!barTap(t,x,y)&&t==0)tap(x,y-top()+sy);}void tap(int x,int y){}
+ static int wrap(Graphics g,String s,int x,int y,int w,Font f,boolean draw){if(s==null||s.length()==0)return 0;int h=f.getHeight(),n=0,i=0,L=s.length();while(i<L){int e=i,sp=-1,q=0;while(e<L&&s.charAt(e)!='\n'){q+=f.charWidth(s.charAt(e));if(q>w&&e>i)break;if(s.charAt(e)==' ')sp=e;e++;}int c=e;if(e<L&&s.charAt(e)!='\n'&&sp>i)c=sp;if(draw)g.drawString(s.substring(i,c),x,y+n*h,20);n++;i=c;if(i<L&&(s.charAt(i)==' '||s.charAt(i)=='\n'))i++;}return n*h;}}
+//// javax/microedition/lcdui/Ticker.java
+package javax.microedition.lcdui; public class Ticker{String s;public Ticker(String t){if(t==null)throw new NullPointerException();s=t;}public String getString(){return s;}public void setString(String t){s=t;}}
+//// javax/microedition/lcdui/Command.java
+package javax.microedition.lcdui; public class Command{public static final int SCREEN=1,BACK=2,CANCEL=3,OK=4,HELP=5,STOP=6,EXIT=7,ITEM=8;String l,ll;int t,p;public Command(String l,int t,int p){this(l,l,t,p);}public Command(String l,String q,int t,int p){if(l==null)throw new NullPointerException();this.l=l;ll=q;this.t=t;this.p=p;}public String getLabel(){return l;}public String getLongLabel(){return ll;}public int getCommandType(){return t;}public int getPriority(){return p;}}
+//// javax/microedition/lcdui/CommandListener.java
+package javax.microedition.lcdui; public interface CommandListener{void commandAction(Command c,Displayable d);}
+//// javax/microedition/lcdui/ItemCommandListener.java
+package javax.microedition.lcdui; public interface ItemCommandListener{void commandAction(Command c,Item d);}
+//// javax/microedition/lcdui/ItemStateListener.java
+package javax.microedition.lcdui; public interface ItemStateListener{void itemStateChanged(Item d);}
+//// javax/microedition/lcdui/Choice.java
+package javax.microedition.lcdui; public interface Choice{int EXCLUSIVE=1,MULTIPLE=2,IMPLICIT=3,POPUP=4,TEXT_WRAP_DEFAULT=0,TEXT_WRAP_ON=1,TEXT_WRAP_OFF=2;int size();String getString(int i);Image getImage(int i);int append(String s,Image m);void insert(int i,String s,Image m);void delete(int i);void deleteAll();void set(int i,String s,Image m);boolean isSelected(int i);int getSelectedIndex();int getSelectedFlags(boolean[] b);void setSelectedIndex(int i,boolean b);void setSelectedFlags(boolean[] b);void setFitPolicy(int f);int getFitPolicy();void setFont(int i,Font f);Font getFont(int i);}
+//// javax/microedition/lcdui/PfChoice.java
+package javax.microedition.lcdui;
+class PfChoice{int type,at;java.util.Vector s=new java.util.Vector(),m=new java.util.Vector(),on=new java.util.Vector();PfChoice(int t){type=t;}
+ int add(int i,String x,Image g){if(x==null)throw new NullPointerException();s.insertElementAt(x,i);m.insertElementAt(new Image[]{g},i);on.insertElementAt(new boolean[]{type!=2&&s.size()==1},i);return i;}
+ boolean[] f(int i){return (boolean[])on.elementAt(i);}Image img(int i){return ((Image[])m.elementAt(i))[0];}void del(int i){boolean b=f(i)[0];s.removeElementAt(i);m.removeElementAt(i);on.removeElementAt(i);if(b&&type!=2&&s.size()>0)f(Math.min(i,s.size()-1))[0]=true;if(at>=s.size())at=Math.max(0,s.size()-1);}
+ int sel(){if(type==2)return -1;if(type==3)return s.size()==0?-1:at;for(int i=0;i<s.size();i++)if(f(i)[0])return i;return -1;}void set(int i,boolean b){if(type==2)f(i)[0]=b;else if(b){for(int k=0;k<s.size();k++)f(k)[0]=k==i;if(type==3)at=i;}}
+ int rowH(){return Displayable.F().getHeight()+8;}int height(){return s.size()*rowH();}
+ void draw(Graphics g,int y,int W,boolean foc){Font f=Displayable.F();g.setFont(f);int h=rowH();for(int i=0;i<s.size();i++,y+=h){boolean q=foc&&i==at;if(q){g.setColor(0xffe14d);g.fillRect(0,y,W,h);}g.setColor(q?0:0xffffff);int x=6;if(type!=3){g.drawRect(x,y+h/2-5,10,10);if(f(i)[0])g.fillRect(x+3,y+h/2-2,5,5);x+=18;}Image z=img(i);if(z!=null){g.drawImage(z,x,y+h/2,6);x+=z.getWidth()+4;}g.drawString((String)s.elementAt(i),x,y+4,20);}}}
+//// javax/microedition/lcdui/List.java
+package javax.microedition.lcdui;
+public class List extends Screen implements Choice{public static final Command SELECT_COMMAND=new Command("",1,0);private PfChoice c;private Command sc=SELECT_COMMAND;
+ public List(String t,int k){super(t);c=new PfChoice(k);}public List(String t,int k,String[] s,Image[] m){this(t,k);for(int i=0;i<s.length;i++)append(s[i],m==null?null:m[i]);}
+ public int size(){return c.s.size();}public String getString(int i){return (String)c.s.elementAt(i);}public Image getImage(int i){return c.img(i);}public int append(String s,Image m){int i=c.add(size(),s,m);bar();return i;}public void insert(int i,String s,Image m){c.add(i,s,m);bar();}public void delete(int i){c.del(i);bar();}public void deleteAll(){while(size()>0)c.del(0);bar();}public void set(int i,String s,Image m){c.s.setElementAt(s,i);c.m.setElementAt(new Image[]{m},i);bar();}
+ public boolean isSelected(int i){return c.type==3?i==c.at:c.f(i)[0];}public int getSelectedIndex(){return c.sel();}public int getSelectedFlags(boolean[] b){int n=0;for(int i=0;i<b.length;i++){b[i]=i<size()&&isSelected(i);if(b[i])n++;}return n;}public void setSelectedIndex(int i,boolean b){c.set(i,b);bar();}public void setSelectedFlags(boolean[] b){for(int i=0;i<size()&&i<b.length;i++)c.set(i,b[i]);}public void setFitPolicy(int f){}public int getFitPolicy(){return 0;}public void setFont(int i,Font f){}public Font getFont(int i){return F();}public void setSelectCommand(Command x){sc=x;}
+ void body(Graphics g){c.draw(g,0,pf.Host.width(),true);}private void see(){int y=c.at*c.rowH(),h=getHeight();if(y<sy)sy=y;if(y+c.rowH()>sy+h)sy=y+c.rowH()-h;repaintAll();}
+ void key(int k){int n=size();if(n==0)return;if(k==-1||k=='2')c.at=(c.at+n-1)%n;else if(k==-2||k=='8')c.at=(c.at+1)%n;else if(k==-5||k=='5'){if(c.type==3){if(sc!=null)fire(sc);return;}c.set(c.at,c.type==2?!c.f(c.at)[0]:true);}see();}
+ void tap(int x,int y){int i=y/c.rowH();if(i>=0&&i<size()){c.at=i;see();key(-5);}}}
+//// javax/microedition/lcdui/Item.java
+package javax.microedition.lcdui;
+public abstract class Item{public static final int LAYOUT_DEFAULT=0,LAYOUT_LEFT=1,LAYOUT_RIGHT=2,LAYOUT_CENTER=3,LAYOUT_TOP=16,LAYOUT_BOTTOM=32,LAYOUT_VCENTER=48,LAYOUT_NEWLINE_BEFORE=256,LAYOUT_NEWLINE_AFTER=512,LAYOUT_SHRINK=1024,LAYOUT_EXPAND=2048,LAYOUT_VSHRINK=4096,LAYOUT_VEXPAND=8192,LAYOUT_2=16384,PLAIN=0,HYPERLINK=1,BUTTON=2;
+ String label;int lay;Form form;ItemCommandListener icl;java.util.Vector ic=new java.util.Vector();Command dc;public String getLabel(){return label;}public void setLabel(String s){label=s;ch();}public int getLayout(){return lay;}public void setLayout(int l){lay=l;}void ch(){if(form!=null)form.bar();}
+ public void addCommand(Command c){if(!ic.contains(c))ic.addElement(c);}public void removeCommand(Command c){ic.removeElement(c);}public void setItemCommandListener(ItemCommandListener l){icl=l;}public void setDefaultCommand(Command c){dc=c;if(c!=null)addCommand(c);}public void notifyStateChanged(){if(form!=null&&form.isl!=null)form.isl.itemStateChanged(this);}public int getPreferredWidth(){return pf.Host.width();}public int getPreferredHeight(){return h(pf.Host.width());}public int getMinimumWidth(){return 1;}public int getMinimumHeight(){return 1;}public void setPreferredSize(int w,int h){}
+ int lh(int w){return label==null?0:Screen.wrap(null,label,0,0,w-8,Displayable.F(),false);}abstract int h(int w);abstract void paint(Graphics g,int y,int w,boolean f);boolean focus(){return ic.size()>0;}boolean key(int k){if(k==-5&&icl!=null&&ic.size()>0){icl.commandAction(dc!=null?dc:(Command)ic.elementAt(0),this);return true;}return false;}void tap(int x,int y){key(-5);}void typed(String s){}
+ int lab(Graphics g,int y,int w){g.setFont(Displayable.F());g.setColor(DIM);return y+Screen.wrap(g,label,4,y,w-8,Displayable.F(),true);}static final int DIM=0xb8b8c2;}
+//// javax/microedition/lcdui/StringItem.java
+package javax.microedition.lcdui;
+public class StringItem extends Item{String s;Font f;public StringItem(String l,String t){label=l;s=t;}public StringItem(String l,String t,int a){this(l,t);}public String getText(){return s;}public void setText(String t){s=t;ch();}public int getAppearanceMode(){return 0;}public void setFont(Font q){f=q;ch();}public Font getFont(){return f==null?Displayable.F():f;}int h(int w){return lh(w)+Screen.wrap(null,s,0,0,w-8,getFont(),false)+4;}
+ void paint(Graphics g,int y,int w,boolean q){if(q){g.setColor(0x2a2a34);g.fillRect(0,y,w,h(w));}y=lab(g,y+2,w);g.setFont(getFont());g.setColor(0xffffff);Screen.wrap(g,s,4,y,w-8,getFont(),true);}}
+//// javax/microedition/lcdui/ImageItem.java
+package javax.microedition.lcdui;
+public class ImageItem extends Item{Image m;String alt;public ImageItem(String l,Image i,int a,String t){label=l;m=i;lay=a;alt=t;}public ImageItem(String l,Image i,int a,String t,int q){this(l,i,a,t);}public Image getImage(){return m;}public void setImage(Image i){m=i;ch();}public String getAltText(){return alt;}public void setAltText(String s){alt=s;}int h(int w){return lh(w)+(m==null?0:m.getHeight())+4;}void paint(Graphics g,int y,int w,boolean q){y=lab(g,y+2,w);if(m!=null)g.drawImage(m,w/2,y,17);}}
+//// javax/microedition/lcdui/Spacer.java
+package javax.microedition.lcdui; public class Spacer extends Item{int a;public Spacer(int w,int h){a=h;}int h(int w){return a;}void paint(Graphics g,int y,int w,boolean q){}}
+//// javax/microedition/lcdui/Gauge.java
+package javax.microedition.lcdui;
+public class Gauge extends Item{public static final int INDEFINITE=-1,CONTINUOUS_IDLE=0,INCREMENTAL_IDLE=1,CONTINUOUS_RUNNING=2,INCREMENTAL_UPDATING=3;boolean in;int m,v;public Gauge(String l,boolean i,int x,int q){label=l;in=i;m=x;v=q;}public int getValue(){return v;}public void setValue(int x){v=x<0?0:m>0&&x>m?m:x;ch();}public int getMaxValue(){return m;}public void setMaxValue(int x){m=x;ch();}public boolean isInteractive(){return in;}int h(int w){return lh(w)+16;}boolean focus(){return in;}
+ void paint(Graphics g,int y,int w,boolean q){y=lab(g,y+2,w);g.setColor(q?0xffe14d:0xffffff);g.drawRect(6,y+2,w-13,8);if(m>0)g.fillRect(8,y+4,(w-16)*v/m,5);}boolean key(int k){if(in&&(k==-3||k==-4)){setValue(v+(k==-4?1:-1));notifyStateChanged();return true;}return super.key(k);}}
+//// javax/microedition/lcdui/ChoiceGroup.java
+package javax.microedition.lcdui;
+public class ChoiceGroup extends Item implements Choice{PfChoice c;public ChoiceGroup(String l,int t){label=l;c=new PfChoice(t);}public ChoiceGroup(String l,int t,String[] s,Image[] m){this(l,t);for(int i=0;i<s.length;i++)append(s[i],m==null?null:m[i]);}
+ public int size(){return c.s.size();}public String getString(int i){return (String)c.s.elementAt(i);}public Image getImage(int i){return c.img(i);}public int append(String s,Image m){int i=c.add(size(),s,m);ch();return i;}public void insert(int i,String s,Image m){c.add(i,s,m);ch();}public void delete(int i){c.del(i);ch();}public void deleteAll(){while(size()>0)c.del(0);ch();}public void set(int i,String s,Image m){c.s.setElementAt(s,i);c.m.setElementAt(new Image[]{m},i);ch();}
+ public boolean isSelected(int i){return c.f(i)[0];}public int getSelectedIndex(){return c.sel();}public int getSelectedFlags(boolean[] b){int n=0;for(int i=0;i<b.length;i++){b[i]=i<size()&&c.f(i)[0];if(b[i])n++;}return n;}public void setSelectedIndex(int i,boolean b){c.set(i,b);ch();}public void setSelectedFlags(boolean[] b){for(int i=0;i<size()&&i<b.length;i++)c.set(i,b[i]);ch();}public void setFitPolicy(int f){}public int getFitPolicy(){return 0;}public void setFont(int i,Font f){}public Font getFont(int i){return Displayable.F();}
+ int h(int w){return lh(w)+c.height()+4;}boolean focus(){return size()>0;}void paint(Graphics g,int y,int w,boolean q){y=lab(g,y+2,w);c.draw(g,y,w,q);}
+ boolean key(int k){if(k==-1&&c.at>0){c.at--;return true;}if(k==-2&&c.at<size()-1){c.at++;return true;}if(k==-5){c.set(c.at,c.type==2?!c.f(c.at)[0]:true);notifyStateChanged();return true;}return false;}void tap(int x,int y){int i=(y-lh(pf.Host.width())-2)/c.rowH();if(i>=0&&i<size()){c.at=i;key(-5);}}}
+//// javax/microedition/lcdui/TextField.java
+package javax.microedition.lcdui;
+public class TextField extends Item{public static final int ANY=0,EMAILADDR=1,NUMERIC=2,PHONENUMBER=3,URL=4,DECIMAL=5,PASSWORD=0x10000,UNEDITABLE=0x20000,SENSITIVE=0x40000,NON_PREDICTIVE=0x80000,INITIAL_CAPS_WORD=0x100000,INITIAL_CAPS_SENTENCE=0x200000,CONSTRAINT_MASK=0xffff;String s="";int m,c;public TextField(String l,String t,int x,int k){label=l;m=x;c=k;setString(t);}
+ public String getString(){return s;}public void setString(String t){s=t==null?"":t;ch();}public int size(){return s.length();}public int getMaxSize(){return m;}public int setMaxSize(int x){return m=x;}public int getCaretPosition(){return s.length();}public void setConstraints(int k){c=k;}public int getConstraints(){return c;}public void setInitialInputMode(String q){}public void insert(String t,int p){setString(s.substring(0,p)+t+s.substring(p));}public void delete(int o,int n){setString(s.substring(0,o)+s.substring(o+n));}public int getChars(char[] d){s.getChars(0,s.length(),d,0);return s.length();}public void setChars(char[] d,int o,int n){setString(d==null?"":new String(d,o,n));}
+ int h(int w){return lh(w)+Displayable.F().getHeight()+12;}boolean focus(){return true;}void paint(Graphics g,int y,int w,boolean q){y=lab(g,y+2,w);int h=Displayable.F().getHeight()+6;g.setColor(q?0xffe14d:0x77777f);g.drawRect(4,y,w-9,h);g.setColor(0xffffff);String t=s;if((c&PASSWORD)!=0){t="";for(int i=0;i<s.length();i++)t+="*";}g.drawString(t,8,y+3,20);}
+ boolean key(int k){if((k==-5||k>32)&&(c&UNEDITABLE)==0){pf.Host.keyboard(s,m,c&65535);return true;}return false;}void typed(String t){setString(t);notifyStateChanged();}}
+//// javax/microedition/lcdui/DateField.java
+package javax.microedition.lcdui; public class DateField extends StringItem{public static final int DATE=1,TIME=2,DATE_TIME=3;java.util.Date d;int m;public DateField(String l,int q){super(l,"-");m=q;}public DateField(String l,int q,java.util.TimeZone z){this(l,q);}public java.util.Date getDate(){return d;}public void setDate(java.util.Date x){d=x;setText(x==null?"-":x.toString());}public int getInputMode(){return m;}public void setInputMode(int q){m=q;}}
+//// javax/microedition/lcdui/CustomItem.java
+package javax.microedition.lcdui; public abstract class CustomItem extends Item{protected static final int TRAVERSE_HORIZONTAL=1,TRAVERSE_VERTICAL=2,KEY_PRESS=4,KEY_RELEASE=8,KEY_REPEAT=16,POINTER_PRESS=32,POINTER_RELEASE=64,POINTER_DRAG=128,NONE=0;protected CustomItem(String l){label=l;}protected abstract int getMinContentWidth();protected abstract int getMinContentHeight();protected abstract int getPrefContentWidth(int h);protected abstract int getPrefContentHeight(int w);protected abstract void paint(Graphics g,int w,int h);protected final void invalidate(){ch();}protected final void repaint(){ch();}protected final void repaint(int x,int y,int w,int h){ch();}public int getGameAction(int k){return Canvas.act(k);}protected final int getInteractionModes(){return 28;}protected void sizeChanged(int w,int h){}protected boolean traverse(int d,int w,int h,int[] v){return false;}protected void traverseOut(){}protected void keyPressed(int k){}protected void keyReleased(int k){}protected void keyRepeated(int k){}protected void pointerPressed(int x,int y){}protected void pointerReleased(int x,int y){}protected void pointerDragged(int x,int y){}protected void showNotify(){}protected void hideNotify(){}
+ int h(int w){return lh(w)+getPrefContentHeight(w)+4;}boolean focus(){return true;}void paint(Graphics g,int y,int w,boolean q){y=lab(g,y+2,w);g.translate(0,y);g.setColor(0xffffff);paint(g,w,getPrefContentHeight(w));g.translate(0,-y);}boolean key(int k){if(k==-1||k==-2)return false;keyPressed(k);return super.key(k);}}
+//// javax/microedition/lcdui/Form.java
+package javax.microedition.lcdui;
+public class Form extends Screen{java.util.Vector v=new java.util.Vector();int f=-1;ItemStateListener isl;public Form(String t){super(t);}public Form(String t,Item[] a){super(t);if(a!=null)for(int i=0;i<a.length;i++)append(a[i]);}
+ private Item I(int i){return (Item)v.elementAt(i);}public int append(Item i){if(i.form!=null&&i.form!=this)throw new IllegalStateException();i.form=this;v.addElement(i);if(f<0&&i.focus())f=v.size()-1;bar();return v.size()-1;}public int append(String s){return append(new StringItem(null,s));}public int append(Image m){return append(new ImageItem(null,m,0,null));}
+ public void insert(int k,Item i){i.form=this;v.insertElementAt(i,k);fx();}public void delete(int k){I(k).form=null;v.removeElementAt(k);fx();}public void deleteAll(){while(v.size()>0)delete(0);}public void set(int k,Item i){I(k).form=null;i.form=this;v.setElementAt(i,k);fx();}public Item get(int k){return I(k);}public int size(){return v.size();}public void setItemStateListener(ItemStateListener l){isl=l;}
+ private void fx(){if(f>=v.size()||f>=0&&!I(f).focus())f=-1;if(f<0)for(int i=0;i<v.size();i++)if(I(i).focus()){f=i;break;}bar();}int ht(){int y=0,w=pf.Host.width();for(int i=0;i<v.size();i++)y+=I(i).h(w);return y;}
+ void body(Graphics g){int y=0,w=pf.Host.width();for(int i=0;i<v.size();i++){I(i).paint(g,y,w,i==f);y+=I(i).h(w);}}
+ void key(int k){if(f>=0&&I(f).key(k)){repaintAll();return;}if(k!=-1&&k!=-2)return;int d=k==-1?-1:1,i=f<0?-1:f+d;while(f>=0&&i>=0&&i<v.size()&&!I(i).focus())i+=d;int H=getHeight();if(f>=0&&i>=0&&i<v.size()){f=i;int y=0,w=pf.Host.width();for(int q=0;q<i;q++)y+=I(q).h(w);if(y<sy)sy=y;if(y+I(i).h(w)>sy+H)sy=y+I(i).h(w)-H;}else sy=Math.max(0,Math.min(Math.max(0,ht()-H),sy+d*H/2));repaintAll();}
+ void tap(int x,int y){int q=0,w=pf.Host.width();for(int i=0;i<v.size();i++){int h=I(i).h(w);if(y>=q&&y<q+h){if(I(i).focus()){f=i;I(i).tap(x,y-q);repaintAll();}return;}q+=h;}}void typed(String s){if(f>=0){I(f).typed(s);repaintAll();}}}
+//// javax/microedition/lcdui/TextBox.java
+package javax.microedition.lcdui;
+public class TextBox extends Screen{TextField t;public TextBox(String a,String s,int m,int c){super(a);t=new TextField(null,s,m,c);}public String getString(){return t.s;}public void setString(String s){t.setString(s);bar();}public int size(){return t.size();}public int getMaxSize(){return t.m;}public int setMaxSize(int x){return t.m=x;}public int getCaretPosition(){return t.size();}public void setConstraints(int k){t.c=k;}public int getConstraints(){return t.c;}public void setInitialInputMode(String q){}public void insert(String s,int p){t.insert(s,p);bar();}public void delete(int o,int n){t.delete(o,n);bar();}public int getChars(char[] d){return t.getChars(d);}public void setChars(char[] d,int o,int n){t.setChars(d,o,n);bar();}
+ void shown(){key(-5);}void body(Graphics g){g.setColor(0xffffff);g.setFont(F());int h=wrap(g,t.s+"_",6,6,pf.Host.width()-12,F(),true);g.drawRect(2,2,pf.Host.width()-5,h+8);}void key(int k){if(k==-1||k==-2)return;t.key(-5);}void tap(int x,int y){key(-5);}void typed(String s){t.s=s;repaintAll();}}
+//// javax/microedition/lcdui/AlertType.java
+package javax.microedition.lcdui; public class AlertType{public static final AlertType INFO=new AlertType(),WARNING=new AlertType(),ERROR=new AlertType(),ALARM=new AlertType(),CONFIRMATION=new AlertType();protected AlertType(){}public boolean playSound(Display d){try{javax.microedition.media.Manager.playTone(80,120,60);}catch(Exception e){}return true;}}
+//// javax/microedition/lcdui/Alert.java
+package javax.microedition.lcdui;
+public class Alert extends Screen implements Runnable{public static final int FOREVER=-2;public static final Command DISMISS_COMMAND=new Command("OK",4,0);String s;Image m;int t=2500;AlertType a;Displayable next;Gauge g;boolean on;public Alert(String q){this(q,null,null,null);}public Alert(String q,String x,Image i,AlertType k){super(q);s=x;m=i;a=k;cmds.addElement(DISMISS_COMMAND);}
+ public int getDefaultTimeout(){return 2500;}public int getTimeout(){return t;}public void setTimeout(int x){t=x;}public AlertType getType(){return a;}public void setType(AlertType k){a=k;}public String getString(){return s;}public void setString(String x){s=x;bar();}public Image getImage(){return m;}public void setImage(Image i){m=i;bar();}public void setIndicator(Gauge q){g=q;}public Gauge getIndicator(){return g;}
+ public void addCommand(Command c){cmds.removeElement(DISMISS_COMMAND);super.addCommand(c);}public void removeCommand(Command c){super.removeCommand(c);if(cmds.size()==0)cmds.addElement(DISMISS_COMMAND);}
+ void shown(){on=true;if(t!=FOREVER&&cmds.size()<2)new Thread(this).start();}void gone(){on=false;}public void run(){try{Thread.sleep(t);}catch(InterruptedException e){}if(on)pf.Host.post(10,0,0,0,cmds.elementAt(0));}
+ void fire(Command c){if(!on)return;if(cl!=null){cl.commandAction(c,this);if(cl!=null&&c!=DISMISS_COMMAND)return;}if(Display.cur==this&&Display.want==this&&next!=null)Display.getDisplay(null).setCurrent(next);}
+ void body(Graphics q){int y=6,W=pf.Host.width();if(m!=null){q.drawImage(m,W/2,y,17);y+=m.getHeight()+6;}q.setColor(0xffffff);q.setFont(F());y+=wrap(q,s,6,y,W-12,F(),true);if(g!=null)g.paint(q,y+4,W,false);}void key(int k){if(k==-5&&cmds.size()>0)fire((Command)cmds.elementAt(0));}void tap(int x,int y){key(-5);}}
+//// javax/microedition/lcdui/Canvas.java
+package javax.microedition.lcdui;
+public abstract class Canvas extends Displayable{public static final int UP=1,LEFT=2,RIGHT=5,DOWN=6,FIRE=8,GAME_A=9,GAME_B=10,GAME_C=11,GAME_D=12,KEY_NUM0=48,KEY_NUM1=49,KEY_NUM2=50,KEY_NUM3=51,KEY_NUM4=52,KEY_NUM5=53,KEY_NUM6=54,KEY_NUM7=55,KEY_NUM8=56,KEY_NUM9=57,KEY_STAR=42,KEY_POUND=35;boolean fs;protected Canvas(){}
+ boolean full(){return fs;}protected abstract void paint(Graphics g);void draw(Graphics g){paint(g);}public boolean isDoubleBuffered(){return true;}public boolean hasPointerEvents(){return true;}public boolean hasPointerMotionEvents(){return true;}public boolean hasRepeatEvents(){return true;}
+ public void setFullScreenMode(boolean b){fs=b;repaintAll();}public final void repaint(){repaintAll();}public final void repaint(int x,int y,int w,int h){dirt(x,y,w,h);}public final void serviceRepaints(){if(dirty&&Display.cur==this)doPaint();}
+ static int act(int k){switch(k){case -1:case 50:return 1;case -2:case 56:return 6;case -3:case 52:return 2;case -4:case 54:return 5;case -5:case 53:return 8;case 49:return 9;case 51:return 10;case 55:return 11;case 57:return 12;}return 0;}
+ public int getGameAction(int k){return act(k);}public int getKeyCode(int a){switch(a){case 1:return -1;case 6:return -2;case 2:return -3;case 5:return -4;case 8:return -5;case 9:return 49;case 10:return 51;case 11:return 55;case 12:return 57;}throw new IllegalArgumentException();}
+ public String getKeyName(int k){switch(k){case -1:return "Up";case -2:return "Down";case -3:return "Left";case -4:return "Right";case -5:return "Fire";case -6:return "Soft1";case -7:return "Soft2";case -8:return "Clear";}if(k>=32&&k<127)return String.valueOf((char)k);return "Key"+k;}
+ protected void keyPressed(int k){}protected void keyReleased(int k){}protected void keyRepeated(int k){}protected void pointerPressed(int x,int y){}protected void pointerReleased(int x,int y){}protected void pointerDragged(int x,int y){}protected void showNotify(){}protected void hideNotify(){}
+ void down(int k){if(!menuKey(k))keyPressed(k);}void up(int k){keyReleased(k);}void rep(int k){if(!menu)keyRepeated(k);}void ptr(int t,int x,int y){if(barTap(t,x,y))return;if(t==0)pointerPressed(x,y);else if(t==1)pointerReleased(x,y);else pointerDragged(x,y);}void shown(){showNotify();}void gone(){hideNotify();}}
+//// javax/microedition/lcdui/game/GameCanvas.java
+package javax.microedition.lcdui.game; import javax.microedition.lcdui.*;
+public abstract class GameCanvas extends Canvas{public static final int UP_PRESSED=2,DOWN_PRESSED=64,LEFT_PRESSED=4,RIGHT_PRESSED=32,FIRE_PRESSED=256,GAME_A_PRESSED=512,GAME_B_PRESSED=1024,GAME_C_PRESSED=2048,GAME_D_PRESSED=4096;private Image b;protected GameCanvas(boolean s){b=Image.createImage(getWidth(),getHeight());}
+ protected Graphics getGraphics(){return b.getGraphics();}public void paint(Graphics g){g.drawImage(b,0,0,20);}public void flushGraphics(){flushGraphics(0,0,getWidth(),getHeight());}public void flushGraphics(int x,int y,int w,int h){if(isShown()){show(b,x,y,w,h);pf.Host.flush();}else pf.Host.idle();}private static native void show(Image b,int x,int y,int w,int h);public native int getKeyStates();}
+//// javax/microedition/lcdui/Font.java
+package javax.microedition.lcdui;
+public final class Font{public static final int STYLE_PLAIN=0,STYLE_BOLD=1,STYLE_ITALIC=2,STYLE_UNDERLINED=4,SIZE_SMALL=8,SIZE_MEDIUM=0,SIZE_LARGE=16,FACE_SYSTEM=0,FACE_MONOSPACE=32,FACE_PROPORTIONAL=64,FONT_STATIC_TEXT=0,FONT_INPUT_TEXT=1;int f,s,z;private static java.util.Hashtable c=new java.util.Hashtable();private Font(int a,int b,int q){f=a;s=b;z=q;init();}private native void init();
+ public static Font getFont(int a,int b,int q){Integer k=new Integer(a<<8|b<<5|q);Font x=(Font)c.get(k);if(x==null){x=new Font(a,b,q);c.put(k,x);}return x;}public static Font getFont(int k){return getDefaultFont();}public static Font getDefaultFont(){return getFont(0,0,0);}public int getStyle(){return s;}public int getSize(){return z;}public int getFace(){return f;}public boolean isPlain(){return s==0;}public boolean isBold(){return (s&1)!=0;}public boolean isItalic(){return (s&2)!=0;}public boolean isUnderlined(){return (s&4)!=0;}
+ public native int getHeight();public native int getBaselinePosition();public native int charWidth(char c);public native int stringWidth(String s);public int charsWidth(char[] c,int o,int n){return stringWidth(new String(c,o,n));}public int substringWidth(String s,int o,int n){return stringWidth(s.substring(o,o+n));}}
+//// javax/microedition/lcdui/Image.java
+package javax.microedition.lcdui;
+public class Image{private Image(){}private native void blank(int w,int h,int c);private native boolean load(byte[] b,int o,int n);private native void copy(Image i,int x,int y,int w,int h,int t);private native void rgb(int[] p,int w,int h,boolean a);private native void froz();
+ public static Image createImage(int w,int h){if(w<=0||h<=0)throw new IllegalArgumentException();Image i=new Image();i.blank(w,h,-1);return i;}public static Image pfFill(int w,int h,int c){Image i=new Image();i.blank(w,h,c);return i;}
+ public static Image createImage(byte[] b,int o,int n){Image i=new Image();if(!i.load(b,o,n))throw new IllegalArgumentException("image");return i;}public static Image createImage(String s) throws java.io.IOException{byte[] b=pf.Host.resource("",s.startsWith("/")?s:"/"+s);if(b==null)throw new java.io.IOException(s);Image i=new Image();if(!i.load(b,0,b.length))throw new java.io.IOException(s);return i;}
+ public static Image createImage(java.io.InputStream s) throws java.io.IOException{java.io.ByteArrayOutputStream o=new java.io.ByteArrayOutputStream();byte[] q=new byte[2048];int n;while((n=s.read(q))>0)o.write(q,0,n);q=o.toByteArray();Image i=new Image();if(!i.load(q,0,q.length))throw new java.io.IOException();return i;}
+ public static Image createImage(Image s){Image i=new Image();i.copy(s,0,0,s.getWidth(),s.getHeight(),0);i.froz();return i;}public static Image createImage(Image s,int x,int y,int w,int h,int t){if(w<=0||h<=0||x<0||y<0||x+w>s.getWidth()||y+h>s.getHeight())throw new IllegalArgumentException();Image i=new Image();i.copy(s,x,y,w,h,t);i.froz();return i;}
+ public static Image createRGBImage(int[] p,int w,int h,boolean a){if(w<=0||h<=0)throw new IllegalArgumentException();if(p.length<w*h)throw new ArrayIndexOutOfBoundsException(p.length);Image i=new Image();i.rgb(p,w,h,a);return i;}
+ public native int getWidth();public native int getHeight();public native boolean isMutable();public native void getRGB(int[] d,int o,int s,int x,int y,int w,int h);public native boolean op(int x,int y);public Graphics getGraphics(){if(!isMutable())throw new IllegalStateException();return Graphics.of(this);}}
+//// javax/microedition/lcdui/Graphics.java
+package javax.microedition.lcdui;
+public class Graphics{public static final int HCENTER=1,VCENTER=2,LEFT=4,RIGHT=8,TOP=16,BOTTOM=32,BASELINE=64,SOLID=0,DOTTED=1;private Font f;Graphics(){}private native void on(Image i);static Graphics of(Image i){Graphics g=new Graphics();g.on(i);g.f=Font.getDefaultFont();return g;}static Graphics ofScreen(){return of(null);}
+ void reset(int x,int y,int w,int h){res(x,y,w,h);f=Font.getDefaultFont();}private native void res(int x,int y,int w,int h);public native void translate(int x,int y);public native int getTranslateX();public native int getTranslateY();
+ public native int getColor();public native void setColor(int c);public native void setARGB(int c);public native int getARGB();public native void setColor(int r,int g,int b);public int getRedComponent(){return getColor()>>16&255;}public int getGreenComponent(){return getColor()>>8&255;}public int getBlueComponent(){return getColor()&255;}public int getGrayScale(){return (getRedComponent()*76+getGreenComponent()*150+getBlueComponent()*29)>>8;}public void setGrayScale(int v){setColor(v,v,v);}public int getDisplayColor(int c){return c&0xffffff;}
+ public Font getFont(){return f;}public void setFont(Font q){f=q==null?Font.getDefaultFont():q;}public native void setStrokeStyle(int s);public native int getStrokeStyle();
+ public native void clipRect(int x,int y,int w,int h);public native void setClip(int x,int y,int w,int h);public native int getClipX();public native int getClipY();public native int getClipWidth();public native int getClipHeight();
+ public native void drawLine(int a,int b,int c,int d);public native void fillRect(int x,int y,int w,int h);public native void drawRect(int x,int y,int w,int h);public native void drawRoundRect(int x,int y,int w,int h,int a,int b);public native void fillRoundRect(int x,int y,int w,int h,int a,int b);public native void fillArc(int x,int y,int w,int h,int a,int b);public native void drawArc(int x,int y,int w,int h,int a,int b);public native void fillTriangle(int a,int b,int c,int d,int e,int f);
+ public native void poly(int[] x,int a,int[] y,int b,int n,boolean fill);
+ public void drawString(String s,int x,int y,int a){str(s,x,y,a,f);}private native void str(String s,int x,int y,int a,Font f);public void drawSubstring(String s,int o,int n,int x,int y,int a){str(s.substring(o,o+n),x,y,a,f);}public void drawChar(char c,int x,int y,int a){str(String.valueOf(c),x,y,a,f);}public void drawChars(char[] c,int o,int n,int x,int y,int a){str(new String(c,o,n),x,y,a,f);}
+ public native void drawImage(Image i,int x,int y,int a);public native void drawRegion(Image i,int sx,int sy,int w,int h,int t,int x,int y,int a);public native void copyArea(int x,int y,int w,int h,int a,int b,int c);public native void drawRGB(int[] p,int o,int s,int x,int y,int w,int h,boolean a);public native void readRGB(int[] p,int o,int s,int x,int y,int w,int h);}
+//// javax/microedition/lcdui/game/Layer.java
+package javax.microedition.lcdui.game; import javax.microedition.lcdui.*;
+public abstract class Layer{int x,y,w,h;boolean vis=true;Layer(){}public void setPosition(int a,int b){x=a;y=b;}public void move(int a,int b){x+=a;y+=b;}public final int getX(){return x;}public final int getY(){return y;}public final int getWidth(){return w;}public final int getHeight(){return h;}public void setVisible(boolean b){vis=b;}public final boolean isVisible(){return vis;}public abstract void paint(Graphics g);}
+//// javax/microedition/lcdui/game/LayerManager.java
+package javax.microedition.lcdui.game; import javax.microedition.lcdui.*;
+public class LayerManager{private java.util.Vector v=new java.util.Vector();private int x,y,w=0x7fffffff,h=0x7fffffff;public LayerManager(){}public void append(Layer l){v.removeElement(l);v.addElement(l);}public void insert(Layer l,int i){v.removeElement(l);v.insertElementAt(l,i);}public Layer getLayerAt(int i){return (Layer)v.elementAt(i);}public int getSize(){return v.size();}public void remove(Layer l){v.removeElement(l);}public void setViewWindow(int a,int b,int c,int d){x=a;y=b;w=c;h=d;}
+ public void paint(Graphics g,int a,int b){int cx=g.getClipX(),cy=g.getClipY(),cw=g.getClipWidth(),ch=g.getClipHeight();g.translate(a-x,b-y);g.clipRect(x,y,w,h);for(int i=v.size()-1;i>=0;i--){Layer l=(Layer)v.elementAt(i);if(l.vis)l.paint(g);}g.translate(x-a,y-b);g.setClip(cx,cy,cw,ch);}}
+//// javax/microedition/lcdui/game/TiledLayer.java
+package javax.microedition.lcdui.game; import javax.microedition.lcdui.*;
+public class TiledLayer extends Layer{private Image m;private int c,r,tw,th,n,per,an;private int[] g;private int[] a=new int[8];public TiledLayer(int c,int r,Image i,int w,int h){if(c<1||r<1||w<1||h<1||i.getWidth()%w!=0||i.getHeight()%h!=0)throw new IllegalArgumentException();this.c=c;this.r=r;g=new int[c*r];setStaticTileSet(i,w,h);}
+ public void setStaticTileSet(Image i,int a,int b){m=i;tw=a;th=b;per=i.getWidth()/a;n=per*(i.getHeight()/b);w=c*a;h=r*b;}public int createAnimatedTile(int t){if(t<0||t>n)throw new IndexOutOfBoundsException();if(an==a.length){int[] q=new int[an*2];System.arraycopy(a,0,q,0,an);a=q;}a[an++]=t;return -an;}public void setAnimatedTile(int i,int t){i=-i-1;if(i<0||i>=an||t<0||t>n)throw new IndexOutOfBoundsException();a[i]=t;}public int getAnimatedTile(int i){i=-i-1;if(i<0||i>=an)throw new IndexOutOfBoundsException();return a[i];}
+ private void ck(int x,int y,int t){if(x<0||x>=c||y<0||y>=r||t>n||t<-an)throw new IndexOutOfBoundsException();}public void setCell(int x,int y,int t){ck(x,y,t);g[y*c+x]=t;}public int getCell(int x,int y){ck(x,y,0);return g[y*c+x];}public void fillCells(int x,int y,int w,int h,int t){for(int j=0;j<h;j++)for(int i=0;i<w;i++)setCell(x+i,y+j,t);}public final int getCellWidth(){return tw;}public final int getCellHeight(){return th;}public final int getColumns(){return c;}public final int getRows(){return r;}
+ public final void paint(Graphics q){if(!vis)return;int cx=q.getClipX()-x,cy=q.getClipY()-y,x0=Math.max(0,cx/tw),y0=Math.max(0,cy/th),x1=Math.min(c-1,(cx+q.getClipWidth())/tw),y1=Math.min(r-1,(cy+q.getClipHeight())/th);for(int j=y0;j<=y1;j++)for(int i=x0;i<=x1;i++){int t=tile(i,j);if(t>0)q.drawRegion(m,(t-1)%per*tw,(t-1)/per*th,tw,th,0,x+i*tw,y+j*th,20);}}
+ private int tile(int i,int j){int t=g[j*c+i];return t<0?a[-t-1]:t;}boolean op(int px,int py){if(px<0||py<0||px>=w||py>=h)return false;int t=tile(px/tw,py/th);return t>0&&m.op((t-1)%per*tw+px%tw,(t-1)/per*th+py%th);}boolean full(int x0,int y0,int x1,int y1){for(int j=Math.max(0,y0/th);j<=Math.min(r-1,(y1-1)/th);j++)for(int i=Math.max(0,x0/tw);i<=Math.min(c-1,(x1-1)/tw);i++)if(tile(i,j)!=0)return true;return false;}}
+//// javax/microedition/lcdui/game/Sprite.java
+package javax.microedition.lcdui.game; import javax.microedition.lcdui.*;
+public class Sprite extends Layer{public static final int TRANS_NONE=0,TRANS_MIRROR_ROT180=1,TRANS_MIRROR=2,TRANS_ROT180=3,TRANS_MIRROR_ROT270=4,TRANS_ROT90=5,TRANS_ROT270=6,TRANS_MIRROR_ROT90=7;private Image m;private int fw,fh,per,n,at,t,rx,ry,cx,cy,cw,ch;private int[] seq;
+ public Sprite(Image i){this(i,i.getWidth(),i.getHeight());}public Sprite(Image i,int a,int b){if(a<1||b<1||i.getWidth()%a!=0||i.getHeight()%b!=0)throw new IllegalArgumentException();img(i,a,b);seq();cw=a;ch=b;dim();}
+ public Sprite(Sprite s){m=s.m;fw=s.fw;fh=s.fh;per=s.per;n=s.n;at=s.at;t=s.t;rx=s.rx;ry=s.ry;cx=s.cx;cy=s.cy;cw=s.cw;ch=s.ch;x=s.x;y=s.y;w=s.w;h=s.h;vis=s.vis;seq=new int[s.seq.length];System.arraycopy(s.seq,0,seq,0,seq.length);}
+ private void img(Image i,int a,int b){m=i;fw=a;fh=b;per=i.getWidth()/a;n=per*(i.getHeight()/b);}private void seq(){seq=new int[n];for(int i=0;i<n;i++)seq[i]=i;}private void dim(){boolean r=t>=4;w=r?fh:fw;h=r?fw:fh;}
+ private int tx(int a,int b){switch(t){case 2:case 3:return fw-1-a;case 5:case 7:return fh-1-b;case 4:case 6:return b;}return a;}private int ty(int a,int b){switch(t){case 1:case 3:return fh-1-b;case 5:case 4:return a;case 6:case 7:return fw-1-a;}return b;}
+ public void defineReferencePixel(int a,int b){rx=a;ry=b;}public void setRefPixelPosition(int a,int b){x=a-tx(rx,ry);y=b-ty(rx,ry);}public int getRefPixelX(){return x+tx(rx,ry);}public int getRefPixelY(){return y+ty(rx,ry);}public void setTransform(int q){if(q<0||q>7)throw new IllegalArgumentException();int a=getRefPixelX(),b=getRefPixelY();t=q;dim();setRefPixelPosition(a,b);}
+ public void setFrame(int i){if(i<0||i>=seq.length)throw new IndexOutOfBoundsException();at=i;}public final int getFrame(){return at;}public int getRawFrameCount(){return n;}public int getFrameSequenceLength(){return seq.length;}public void nextFrame(){at=(at+1)%seq.length;}public void prevFrame(){at=(at+seq.length-1)%seq.length;}
+ public void setFrameSequence(int[] s){at=0;if(s==null){seq();return;}if(s.length<1)throw new IllegalArgumentException();for(int i=0;i<s.length;i++)if(s[i]<0||s[i]>=n)throw new ArrayIndexOutOfBoundsException(s[i]);seq=new int[s.length];System.arraycopy(s,0,seq,0,s.length);}
+ public void setImage(Image i,int a,int b){if(a<1||b<1||i.getWidth()%a!=0||i.getHeight()%b!=0)throw new IllegalArgumentException();int p=getRefPixelX(),q=getRefPixelY(),o=n;boolean z=a!=fw||b!=fh;img(i,a,b);if(n<o){at=0;seq();}if(z){cx=cy=0;cw=a;ch=b;dim();setRefPixelPosition(p,q);}}
+ public void defineCollisionRectangle(int a,int b,int c,int d){if(c<0||d<0)throw new IllegalArgumentException();cx=a;cy=b;cw=c;ch=d;}
+ public final void paint(Graphics g){if(vis){int f=seq[at];g.drawRegion(m,f%per*fw,f/per*fh,fw,fh,t,x,y,20);}}
+ private int[] box(){int a=tx(cx,cy),b=ty(cx,cy),c=tx(cx+cw-1,cy+ch-1),d=ty(cx+cw-1,cy+ch-1);return new int[]{x+Math.min(a,c),y+Math.min(b,d),x+Math.max(a,c)+1,y+Math.max(b,d)+1};}
+ private boolean op(int a,int b){int u,v;switch(t){case 1:u=a;v=fh-1-b;break;case 2:u=fw-1-a;v=b;break;case 3:u=fw-1-a;v=fh-1-b;break;case 4:u=b;v=a;break;case 5:u=b;v=fh-1-a;break;case 6:u=fw-1-b;v=a;break;case 7:u=fw-1-b;v=fh-1-a;break;default:u=a;v=b;}if(u<0||v<0||u>=fw||v>=fh)return false;int f=seq[at];return m.op(f%per*fw+u,f/per*fh+v);}
+ public final boolean collidesWith(Sprite s,boolean p){if(!vis||!s.vis||cw==0||ch==0||s.cw==0||s.ch==0)return false;int[] a=box(),b=s.box();int l=Math.max(a[0],b[0]),u=Math.max(a[1],b[1]),r=Math.min(a[2],b[2]),d=Math.min(a[3],b[3]);if(l>=r||u>=d)return false;if(!p)return true;for(int j=u;j<d;j++)for(int i=l;i<r;i++)if(op(i-x,j-y)&&s.op(i-s.x,j-s.y))return true;return false;}
+ public final boolean collidesWith(TiledLayer s,boolean p){if(!vis||!s.vis)return false;int[] a=box();int l=Math.max(a[0],s.x),u=Math.max(a[1],s.y),r=Math.min(a[2],s.x+s.w),d=Math.min(a[3],s.y+s.h);if(l>=r||u>=d)return false;if(!p)return s.full(l-s.x,u-s.y,r-s.x,d-s.y);for(int j=u;j<d;j++)for(int i=l;i<r;i++)if(op(i-x,j-y)&&s.op(i-s.x,j-s.y))return true;return false;}
+ public final boolean collidesWith(Image s,int p,int q,boolean z){if(!vis)return false;int[] a=box();int l=Math.max(a[0],p),u=Math.max(a[1],q),r=Math.min(a[2],p+s.getWidth()),d=Math.min(a[3],q+s.getHeight());if(l>=r||u>=d)return false;if(!z)return true;for(int j=u;j<d;j++)for(int i=l;i<r;i++)if(op(i-x,j-y)&&s.op(i-p,j-q))return true;return false;}}
+//// javax/microedition/rms/RecordStore.java
+package javax.microedition.rms;
+public class RecordStore{public static final int AUTHMODE_PRIVATE=0,AUTHMODE_ANY=1;private String n;private int open;private java.util.Vector ls=new java.util.Vector();private static java.util.Hashtable all=new java.util.Hashtable();
+ private static native boolean mk(String n,boolean c);private static native byte[] rd(String n,int i);private static native boolean wr(String n,int i,byte[] b,int o,int l);private static native int ad(String n,byte[] b,int o,int l);private static native boolean rm(String n,int i);private static native int[] ids(String n);private static native int nx(String n);private static native int ver(String n);private static native long mod(String n);private static native int sz(String n);private static native boolean drop(String n);private static native String[] names();
+ public static RecordStore openRecordStore(String s,boolean c) throws RecordStoreException,RecordStoreFullException,RecordStoreNotFoundException{if(s.length()<1||s.length()>32)throw new IllegalArgumentException();if(!mk(s,c))throw new RecordStoreNotFoundException(s);RecordStore r=(RecordStore)all.get(s);if(r==null){r=new RecordStore();r.n=s;all.put(s,r);}r.open++;return r;}
+ public static RecordStore openRecordStore(String s,boolean c,int a,boolean w) throws RecordStoreException,RecordStoreFullException,RecordStoreNotFoundException{return openRecordStore(s,c);}public static RecordStore openRecordStore(String s,String v,String u) throws RecordStoreException,RecordStoreNotFoundException{return openRecordStore(s,false);}
+ public static void deleteRecordStore(String s) throws RecordStoreException,RecordStoreNotFoundException{RecordStore r=(RecordStore)all.get(s);if(r!=null&&r.open>0)throw new RecordStoreException("open");if(!drop(s))throw new RecordStoreNotFoundException(s);}public static String[] listRecordStores(){return names();}
+ private void ck() throws RecordStoreNotOpenException{if(open<=0)throw new RecordStoreNotOpenException();}public void closeRecordStore() throws RecordStoreNotOpenException,RecordStoreException{ck();open--;}public void setMode(int a,boolean w) throws RecordStoreException{}
+ public String getName() throws RecordStoreNotOpenException{ck();return n;}public int getVersion() throws RecordStoreNotOpenException{ck();return ver(n);}public int getNumRecords() throws RecordStoreNotOpenException{ck();return ids(n).length;}public int getSize() throws RecordStoreNotOpenException{ck();return sz(n);}public int getSizeAvailable() throws RecordStoreNotOpenException{ck();return 1000000;}public long getLastModified() throws RecordStoreNotOpenException{ck();return mod(n);}public int getNextRecordID() throws RecordStoreNotOpenException,RecordStoreException{ck();return nx(n);}
+ public void addRecordListener(RecordListener l){if(!ls.contains(l))ls.addElement(l);}public void removeRecordListener(RecordListener l){ls.removeElement(l);}
+ public int addRecord(byte[] b,int o,int l) throws RecordStoreNotOpenException,RecordStoreException,RecordStoreFullException{ck();int i=ad(n,b,o,l);for(int k=0;k<ls.size();k++)((RecordListener)ls.elementAt(k)).recordAdded(this,i);return i;}
+ public void setRecord(int i,byte[] b,int o,int l) throws RecordStoreNotOpenException,InvalidRecordIDException,RecordStoreException,RecordStoreFullException{ck();if(!wr(n,i,b,o,l))throw new InvalidRecordIDException();for(int k=0;k<ls.size();k++)((RecordListener)ls.elementAt(k)).recordChanged(this,i);}
+ public void deleteRecord(int i) throws RecordStoreNotOpenException,InvalidRecordIDException,RecordStoreException{ck();if(!rm(n,i))throw new InvalidRecordIDException();for(int k=0;k<ls.size();k++)((RecordListener)ls.elementAt(k)).recordDeleted(this,i);}
+ private byte[] g(int i) throws RecordStoreNotOpenException,InvalidRecordIDException{ck();byte[] b=rd(n,i);if(b==null)throw new InvalidRecordIDException();return b;}public byte[] getRecord(int i) throws RecordStoreNotOpenException,InvalidRecordIDException,RecordStoreException{byte[] b=g(i);return b.length==0?null:b;}public int getRecordSize(int i) throws RecordStoreNotOpenException,InvalidRecordIDException,RecordStoreException{return g(i).length;}public int getRecord(int i,byte[] d,int o) throws RecordStoreNotOpenException,InvalidRecordIDException,RecordStoreException{byte[] b=g(i);System.arraycopy(b,0,d,o,b.length);return b.length;}
+ int[] list() throws RecordStoreNotOpenException{ck();return ids(n);}public RecordEnumeration enumerateRecords(RecordFilter f,RecordComparator c,boolean k) throws RecordStoreNotOpenException{ck();return new PfEnum(this,f,c);}}
+//// javax/microedition/rms/PfEnum.java
+package javax.microedition.rms;
+class PfEnum implements RecordEnumeration{RecordStore s;RecordFilter f;RecordComparator c;int[] a;int n,at;boolean upd;PfEnum(RecordStore q,RecordFilter x,RecordComparator y){s=q;f=x;c=y;rebuild();}
+ public void rebuild(){try{int[] i=s.list();a=new int[i.length];n=0;at=0;for(int k=0;k<i.length;k++){if(f!=null&&!f.matches(s.getRecord(i[k])))continue;int p=n;if(c!=null){byte[] b=s.getRecord(i[k]);while(p>0&&c.compare(s.getRecord(a[p-1]),b)==RecordComparator.FOLLOWS)p--;}System.arraycopy(a,p,a,p+1,n-p);a[p]=i[k];n++;}}catch(RecordStoreException e){n=0;}}
+ public int numRecords(){return n;}public int nextRecordId() throws InvalidRecordIDException{if(at>=n)throw new InvalidRecordIDException();return a[at++];}public int previousRecordId() throws InvalidRecordIDException{if(at<=0)throw new InvalidRecordIDException();return a[--at];}public byte[] nextRecord() throws InvalidRecordIDException,RecordStoreNotOpenException,RecordStoreException{return s.getRecord(nextRecordId());}public byte[] previousRecord() throws InvalidRecordIDException,RecordStoreNotOpenException,RecordStoreException{return s.getRecord(previousRecordId());}public boolean hasNextElement(){return at<n;}public boolean hasPreviousElement(){return at>0;}public void reset(){at=0;}public void keepUpdated(boolean b){upd=b;}public boolean isKeptUpdated(){return upd;}public void destroy(){}}
+//// javax/microedition/rms/RecordEnumeration.java
+package javax.microedition.rms; public interface RecordEnumeration{int numRecords();byte[] nextRecord() throws InvalidRecordIDException,RecordStoreNotOpenException,RecordStoreException;int nextRecordId() throws InvalidRecordIDException;byte[] previousRecord() throws InvalidRecordIDException,RecordStoreNotOpenException,RecordStoreException;int previousRecordId() throws InvalidRecordIDException;boolean hasNextElement();boolean hasPreviousElement();void reset();void rebuild();void keepUpdated(boolean k);boolean isKeptUpdated();void destroy();}
+//// javax/microedition/rms/RecordFilter.java
+package javax.microedition.rms; public interface RecordFilter{boolean matches(byte[] b);}
+//// javax/microedition/rms/RecordComparator.java
+package javax.microedition.rms; public interface RecordComparator{int EQUIVALENT=0,FOLLOWS=1,PRECEDES=-1;int compare(byte[] a,byte[] b);}
+//// javax/microedition/rms/RecordListener.java
+package javax.microedition.rms; public interface RecordListener{void recordAdded(RecordStore s,int i);void recordChanged(RecordStore s,int i);void recordDeleted(RecordStore s,int i);}
+//// javax/microedition/media/Controllable.java
+package javax.microedition.media; public interface Controllable{Control[] getControls();Control getControl(String s);}
+//// javax/microedition/media/Control.java
+package javax.microedition.media; public interface Control{}
+//// javax/microedition/media/PlayerListener.java
+package javax.microedition.media; public interface PlayerListener{String STARTED="started",STOPPED="stopped",END_OF_MEDIA="endOfMedia",DURATION_UPDATED="durationUpdated",DEVICE_UNAVAILABLE="deviceUnavailable",DEVICE_AVAILABLE="deviceAvailable",VOLUME_CHANGED="volumeChanged",ERROR="error",CLOSED="closed";void playerUpdate(Player p,String e,Object d);}
+//// javax/microedition/media/TimeBase.java
+package javax.microedition.media; public interface TimeBase{long getTime();}
+//// javax/microedition/media/Player.java
+package javax.microedition.media; public interface Player extends Controllable{int UNREALIZED=100,REALIZED=200,PREFETCHED=300,STARTED=400,CLOSED=0;long TIME_UNKNOWN=-1;void realize() throws MediaException;void prefetch() throws MediaException;void start() throws MediaException;void stop() throws MediaException;void deallocate();void close();long setMediaTime(long t) throws MediaException;long getMediaTime();int getState();long getDuration();String getContentType();void setLoopCount(int n);void addPlayerListener(PlayerListener l);void removePlayerListener(PlayerListener l);void setTimeBase(TimeBase t) throws MediaException;TimeBase getTimeBase();}
+//// javax/microedition/media/control/VolumeControl.java
+package javax.microedition.media.control; public interface VolumeControl extends javax.microedition.media.Control{void setMute(boolean m);boolean isMuted();int setLevel(int l);int getLevel();}
+//// javax/microedition/media/control/ToneControl.java
+package javax.microedition.media.control; public interface ToneControl extends javax.microedition.media.Control{byte VERSION=-2,TEMPO=-3,RESOLUTION=-4,BLOCK_START=-5,BLOCK_END=-6,PLAY_BLOCK=-7,SET_VOLUME=-8,REPEAT=-9,C4=60,SILENCE=-1;void setSequence(byte[] b);}
+//// javax/microedition/media/Manager.java
+package javax.microedition.media;
+public final class Manager{public static final String TONE_DEVICE_LOCATOR="device://tone",MIDI_DEVICE_LOCATOR="device://midi";public static Player createPlayer(java.io.InputStream s,String t) throws java.io.IOException,MediaException{if(s==null)throw new IllegalArgumentException();java.io.ByteArrayOutputStream o=new java.io.ByteArrayOutputStream();byte[] q=new byte[2048];int n;while((n=s.read(q))>0)o.write(q,0,n);return new pf.P(o.toByteArray(),t);}
+ public static Player createPlayer(String l) throws java.io.IOException,MediaException{if(l.equals(TONE_DEVICE_LOCATOR)||l.equals(MIDI_DEVICE_LOCATOR))return new pf.P(null,"audio/x-tone-seq");if(l.startsWith("resource:")){java.io.InputStream i="".getClass().getResourceAsStream(l.substring(9));if(i!=null)return createPlayer(i,"");}throw new MediaException(l);}
+ public static void playTone(int n,int d,int v) throws MediaException{pf.P.tone(n,d,v);}public static String[] getSupportedContentTypes(String p){return new String[]{"audio/midi","audio/x-mid","audio/mid","audio/x-midi","audio/sp-midi","audio/x-wav","audio/wav","audio/mpeg","audio/mp3","audio/x-tone-seq"};}public static String[] getSupportedProtocols(String t){return new String[]{"device","resource"};}public static TimeBase getSystemTimeBase(){return pf.P.tb();}}
+//// pf/P.java
+package pf; import javax.microedition.media.*;import javax.microedition.media.control.*;
+public class P implements Player,VolumeControl,ToneControl,TimeBase{private static int c;private static P tb;private int id=++c,st=100,lv=100,loop=1;private boolean mute;private byte[] d;private String ty;private java.util.Vector ls=new java.util.Vector();
+ public P(byte[] b,String t){d=b;ty=t==null?"":t;if(b!=null)set(id,b);}private static native void set(int i,byte[] b);private static native void seq(int i,byte[] b);private static native void play(int i,int loop,P p);private static native void halt(int i);private static native void free(int i);private static native void vol(int i,int v);private static native long pos(int i);private static native long dur(int i);private static native void seek(int i,long t);public static native void tone(int n,int d,int v);
+ public static TimeBase tb(){if(tb==null)tb=new P(null,"");return tb;}public long getTime(){return System.currentTimeMillis()*1000L;}private void ck(){if(st==0)throw new IllegalStateException();}
+ public void realize(){ck();if(st<200)st=200;}public void prefetch(){ck();if(st<300)st=300;}public void start(){ck();if(st==400)return;st=400;vol(id,mute?0:lv);play(id,loop,this);say(PlayerListener.STARTED);}public void stop(){ck();if(st==400){halt(id);st=300;say(PlayerListener.STOPPED);}}public void deallocate(){ck();if(st==400)stop();if(st>200)st=200;}public void close(){if(st!=0){halt(id);free(id);st=0;d=null;say(PlayerListener.CLOSED);}}
+ public long setMediaTime(long t){ck();seek(id,t);return t;}public long getMediaTime(){return pos(id);}public int getState(){return st;}public long getDuration(){return dur(id);}public String getContentType(){return ty;}public void setLoopCount(int n){if(n==0)throw new IllegalArgumentException();loop=n;}public void addPlayerListener(PlayerListener l){if(l!=null&&!ls.contains(l))ls.addElement(l);}public void removePlayerListener(PlayerListener l){ls.removeElement(l);}public void setTimeBase(TimeBase t){}public TimeBase getTimeBase(){return tb();}
+ public Control[] getControls(){return new Control[]{this};}public Control getControl(String s){return s.indexOf("VolumeControl")>=0||s.indexOf("ToneControl")>=0?this:null;}public void setMute(boolean m){mute=m;vol(id,m?0:lv);}public boolean isMuted(){return mute;}public int setLevel(int l){lv=l<0?0:l>100?100:l;vol(id,mute?0:lv);return lv;}public int getLevel(){return lv;}public void setSequence(byte[] b){if(st>=300)throw new IllegalStateException();seq(id,b);}
+ private void say(String e){for(int i=0;i<ls.size();i++)((PlayerListener)ls.elementAt(i)).playerUpdate(this,e,e==PlayerListener.CLOSED?null:new Long(pos(id)));}public void event(int k){if(st==400){st=300;say(PlayerListener.END_OF_MEDIA);}}}
+//// javax/microedition/io/Connection.java
+package javax.microedition.io; public interface Connection{void close() throws java.io.IOException;}
+//// javax/microedition/io/InputConnection.java
+package javax.microedition.io; public interface InputConnection extends Connection{java.io.InputStream openInputStream() throws java.io.IOException;java.io.DataInputStream openDataInputStream() throws java.io.IOException;}
+//// javax/microedition/io/OutputConnection.java
+package javax.microedition.io; public interface OutputConnection extends Connection{java.io.OutputStream openOutputStream() throws java.io.IOException;java.io.DataOutputStream openDataOutputStream() throws java.io.IOException;}
+//// javax/microedition/io/StreamConnection.java
+package javax.microedition.io; public interface StreamConnection extends InputConnection,OutputConnection{}
+//// javax/microedition/io/ContentConnection.java
+package javax.microedition.io; public interface ContentConnection extends StreamConnection{String getType();String getEncoding();long getLength();}
+//// javax/microedition/io/HttpConnection.java
+package javax.microedition.io; public interface HttpConnection extends ContentConnection{String GET="GET",POST="POST",HEAD="HEAD";int HTTP_OK=200;String getURL();void setRequestMethod(String m) throws java.io.IOException;String getRequestMethod();void setRequestProperty(String k,String v) throws java.io.IOException;String getRequestProperty(String k);int getResponseCode() throws java.io.IOException;String getResponseMessage() throws java.io.IOException;String getHeaderField(String k) throws java.io.IOException;String getHeaderField(int k) throws java.io.IOException;String getHeaderFieldKey(int k) throws java.io.IOException;}
+//// javax/microedition/io/HttpsConnection.java
+package javax.microedition.io; public interface HttpsConnection extends HttpConnection{}
+//// javax/microedition/io/SocketConnection.java
+package javax.microedition.io; public interface SocketConnection extends StreamConnection{}
+//// javax/microedition/io/Connector.java
+package javax.microedition.io;
+public class Connector{public static final int READ=1,WRITE=2,READ_WRITE=3;private Connector(){}public static Connection open(String u) throws java.io.IOException{throw new ConnectionNotFoundException(u);}public static Connection open(String u,int m) throws java.io.IOException{return open(u);}public static Connection open(String u,int m,boolean t) throws java.io.IOException{return open(u);}public static java.io.InputStream openInputStream(String u) throws java.io.IOException{throw new ConnectionNotFoundException(u);}public static java.io.DataInputStream openDataInputStream(String u) throws java.io.IOException{throw new ConnectionNotFoundException(u);}public static java.io.OutputStream openOutputStream(String u) throws java.io.IOException{throw new ConnectionNotFoundException(u);}public static java.io.DataOutputStream openDataOutputStream(String u) throws java.io.IOException{throw new ConnectionNotFoundException(u);}}
+//// javax/wireless/messaging/Message.java
+package javax.wireless.messaging; public interface Message{String getAddress();void setAddress(String s);java.util.Date getTimestamp();}
+//// javax/wireless/messaging/TextMessage.java
+package javax.wireless.messaging; public interface TextMessage extends Message{String getPayloadText();void setPayloadText(String s);}
+//// javax/wireless/messaging/BinaryMessage.java
+package javax.wireless.messaging; public interface BinaryMessage extends Message{byte[] getPayloadData();void setPayloadData(byte[] s);}
+//// javax/wireless/messaging/MessageListener.java
+package javax.wireless.messaging; public interface MessageListener{void notifyIncomingMessage(MessageConnection c);}
+//// javax/wireless/messaging/MessageConnection.java
+package javax.wireless.messaging; public interface MessageConnection extends javax.microedition.io.Connection{String TEXT_MESSAGE="text",BINARY_MESSAGE="binary";Message newMessage(String t);Message newMessage(String t,String a);void send(Message m) throws java.io.IOException;Message receive() throws java.io.IOException;void setMessageListener(MessageListener l) throws java.io.IOException;int numberOfSegments(Message m);}
+//// com/nokia/mid/ui/FullCanvas.java
+package com.nokia.mid.ui; public abstract class FullCanvas extends javax.microedition.lcdui.Canvas{public static final int KEY_UP_ARROW=-1,KEY_DOWN_ARROW=-2,KEY_LEFT_ARROW=-3,KEY_RIGHT_ARROW=-4,KEY_SOFTKEY3=-5,KEY_SOFTKEY1=-6,KEY_SOFTKEY2=-7,KEY_SEND=-10,KEY_END=-11;protected FullCanvas(){setFullScreenMode(true);}public void addCommand(javax.microedition.lcdui.Command c){throw new RuntimeException();}public void setCommandListener(javax.microedition.lcdui.CommandListener l){throw new RuntimeException();}}
+//// com/nokia/mid/ui/DeviceControl.java
+package com.nokia.mid.ui; public class DeviceControl{public static void setLights(int n,int l){}public static void flashLights(long d){}public static void startVibra(int f,long d){pf.Host.vibrate((int)d);}public static void stopVibra(){}}
+//// com/nokia/mid/ui/DirectUtils.java
+package com.nokia.mid.ui; import javax.microedition.lcdui.*; public class DirectUtils{public static Image createImage(byte[] b,int o,int n){Image a=Image.createImage(b,o,n),i=Image.pfFill(a.getWidth(),a.getHeight(),0);i.getGraphics().drawImage(a,0,0,20);return i;}public static Image createImage(int w,int h,int c){return Image.pfFill(w,h,c);}public static DirectGraphics getDirectGraphics(Graphics g){return new PfDirect(g);}}
+//// com/nokia/mid/ui/DirectGraphics.java
+package com.nokia.mid.ui; public interface DirectGraphics{int FLIP_HORIZONTAL=8192,FLIP_VERTICAL=16384,ROTATE_90=90,ROTATE_180=180,ROTATE_270=270,TYPE_BYTE_1_GRAY=1,TYPE_BYTE_1_GRAY_VERTICAL=-1,TYPE_BYTE_2_GRAY=2,TYPE_BYTE_332_RGB=332,TYPE_BYTE_4_GRAY=4,TYPE_BYTE_8_GRAY=8,TYPE_INT_888_RGB=888,TYPE_INT_8888_ARGB=8888,TYPE_USHORT_1555_ARGB=1555,TYPE_USHORT_444_RGB=444,TYPE_USHORT_4444_ARGB=4444,TYPE_USHORT_555_RGB=555,TYPE_USHORT_565_RGB=565;void drawImage(javax.microedition.lcdui.Image i,int x,int y,int a,int m);void drawPixels(byte[] p,byte[] t,int o,int s,int x,int y,int w,int h,int m,int f);void drawPixels(int[] p,boolean t,int o,int s,int x,int y,int w,int h,int m,int f);void drawPixels(short[] p,boolean t,int o,int s,int x,int y,int w,int h,int m,int f);void drawPolygon(int[] x,int a,int[] y,int b,int n,int c);void drawTriangle(int a,int b,int c,int d,int e,int f,int g);void fillPolygon(int[] x,int a,int[] y,int b,int n,int c);void fillTriangle(int a,int b,int c,int d,int e,int f,int g);int getAlphaComponent();int getNativePixelFormat();void getPixels(byte[] p,byte[] t,int o,int s,int x,int y,int w,int h,int f);void getPixels(int[] p,int o,int s,int x,int y,int w,int h,int f);void getPixels(short[] p,int o,int s,int x,int y,int w,int h,int f);void setARGBColor(int c);}
+//// com/nokia/mid/ui/PfDirect.java
+package com.nokia.mid.ui; import javax.microedition.lcdui.*;
+class PfDirect implements DirectGraphics{Graphics g;PfDirect(Graphics q){g=q;}static native int tr(int m);
+ public void drawImage(Image i,int x,int y,int a,int m){if(i==null)throw new NullPointerException();g.drawRegion(i,0,0,i.getWidth(),i.getHeight(),tr(m),x,y,a);}private void put(int[] q,int x,int y,int w,int h,int m,boolean a){int t=tr(m);if(t==0)g.drawRGB(q,0,w,x,y,w,h,a);else g.drawRegion(Image.createRGBImage(q,w,h,a),0,0,w,h,t,x,y,20);}
+ private static native int[] un(Object p,byte[] t,int o,int s,int w,int h,int f,boolean a);private static native void pk(int[] q,Object p,byte[] t,int o,int s,int w,int h,int f);
+ public void drawPixels(byte[] p,byte[] t,int o,int s,int x,int y,int w,int h,int m,int f){put(un(p,t,o,s,w,h,f,true),x,y,w,h,m,true);}public void drawPixels(int[] p,boolean t,int o,int s,int x,int y,int w,int h,int m,int f){put(un(p,null,o,s,w,h,f,t),x,y,w,h,m,t);}public void drawPixels(short[] p,boolean t,int o,int s,int x,int y,int w,int h,int m,int f){put(un(p,null,o,s,w,h,f,t),x,y,w,h,m,t);}
+ private int[] rd(int x,int y,int w,int h){int[] q=new int[w*h];g.readRGB(q,0,w,x,y,w,h);return q;}public void getPixels(byte[] p,byte[] t,int o,int s,int x,int y,int w,int h,int f){pk(rd(x,y,w,h),p,t,o,s,w,h,f);}public void getPixels(int[] p,int o,int s,int x,int y,int w,int h,int f){pk(rd(x,y,w,h),p,null,o,s,w,h,f);}public void getPixels(short[] p,int o,int s,int x,int y,int w,int h,int f){pk(rd(x,y,w,h),p,null,o,s,w,h,f);}
+ private void P(int[] x,int a,int[] y,int b,int n,int c,boolean f){int o=g.getARGB();g.setARGB(c);g.poly(x,a,y,b,n,f);g.setARGB(o);}public void drawPolygon(int[] x,int a,int[] y,int b,int n,int c){P(x,a,y,b,n,c,false);}public void fillPolygon(int[] x,int a,int[] y,int b,int n,int c){P(x,a,y,b,n,c,true);}public void drawTriangle(int a,int b,int c,int d,int e,int f,int q){P(new int[]{a,c,e},0,new int[]{b,d,f},0,3,q,false);}public void fillTriangle(int a,int b,int c,int d,int e,int f,int q){P(new int[]{a,c,e},0,new int[]{b,d,f},0,3,q,true);}
+ public int getAlphaComponent(){return g.getARGB()>>>24;}public int getNativePixelFormat(){return 4444;}public void setARGBColor(int c){g.setARGB(c);}}
+//// com/nokia/mid/sound/SoundListener.java
+package com.nokia.mid.sound; public interface SoundListener{void soundStateChanged(Sound s,int e);}
+//// com/nokia/mid/sound/Sound.java
+package com.nokia.mid.sound; import javax.microedition.media.*;
+public class Sound implements PlayerListener{public static final int FORMAT_TONE=1,FORMAT_WAV=5,SOUND_PLAYING=0,SOUND_STOPPED=1,SOUND_UNINITIALIZED=3;private pf.P p;private SoundListener l;private int f,g=255;private long d;public Sound(byte[] b,int t){init(b,t);}public Sound(int q,long t){init(q,t);}public static int getConcurrentSoundCount(int t){return 1;}public static int[] getSupportedFormats(){return new int[]{1,5};}
+ public void init(byte[] b,int t){if(p!=null)p.close();f=0;p=new pf.P(b,"");p.addPlayerListener(this);}public void init(int q,long t){f=q;d=t;p=null;}public int getState(){return p==null?(f==0?3:1):p.getState()==400?0:1;}public void play(int n){if(f>0){pf.P.tone(-f,(int)d,100);return;}if(p==null)return;p.stop();p.setMediaTime(0);p.setLoopCount(n==0?-1:n);p.setLevel(g*100/255);p.start();if(l!=null)l.soundStateChanged(this,0);}public void resume(){if(p!=null)p.start();}public void stop(){if(p!=null&&p.getState()==400){p.stop();if(l!=null)l.soundStateChanged(this,1);}}public void release(){if(p!=null)p.close();p=null;f=0;if(l!=null)l.soundStateChanged(this,3);}public void setGain(int v){g=v<0?0:v>255?255:v;if(p!=null)p.setLevel(g*100/255);}public int getGain(){return g;}public void setSoundListener(SoundListener q){l=q;}public void playerUpdate(Player q,String e,Object o){if(e==END_OF_MEDIA&&l!=null)l.soundStateChanged(this,1);}}
+//// com/samsung/util/Vibration.java
+package com.samsung.util; public final class Vibration{public static boolean isSupported(){return true;}public static void start(int d,int s){pf.Host.vibrate(d*1000);}public static void stop(){}}
+//// com/samsung/util/LCDLight.java
+package com.samsung.util; public final class LCDLight{public static boolean isSupported(){return true;}public static void on(int d){}public static void off(){}}
+//// com/samsung/util/AudioClip.java
+package com.samsung.util; public class AudioClip{public static final int TYPE_MMF=1,TYPE_MP3=2,TYPE_MIDI=3;private pf.P p;public AudioClip(int t,byte[] b,int o,int n){byte[] q=new byte[n];System.arraycopy(b,o,q,0,n);p=new pf.P(q,"");}public AudioClip(int t,String f) throws java.io.IOException{byte[] b=pf.Host.resource("",f.startsWith("/")?f:"/"+f);if(b==null)throw new java.io.IOException();p=new pf.P(b,"");}public static boolean isSupported(){return true;}public void play(int l,int v){p.stop();p.setMediaTime(0);p.setLoopCount(l<=0?-1:l);p.setLevel(v*20);p.start();}public void stop(){p.stop();}public void pause(){p.stop();}public void resume(){p.start();}}
+//// com/siemens/mp/game/Vibrator.java
+package com.siemens.mp.game; public class Vibrator{public static void triggerVibrator(int d){pf.Host.vibrate(d);}public static void startVibrator(){}public static void stopVibrator(){}}
+//// com/siemens/mp/game/Light.java
+package com.siemens.mp.game; public class Light{public static void setLightOn(){}public static void setLightOff(){}}
+//// com/siemens/mp/game/Sound.java
+package com.siemens.mp.game; public class Sound{public static void playTone(int f,int t){pf.P.tone(-f,t,100);}}
