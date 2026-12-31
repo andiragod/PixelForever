@@ -6,7 +6,7 @@ import { inflateRawSync } from 'node:zlib';
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 
 const DB = 'data.json', MAX = 4e6, MAX_WAIT = 100, MAX_ALL = 800e6, PER_IP = 5, PER_ALL = 40;
-export const CATS = ['action', 'adventure', 'racing', 'puzzle', 'sport', 'rpg', 'other'];
+export const CATS = ['action', 'adventure', 'racing', 'puzzle', 'sport', 'simulation', 'rpg', 'other'];
 
 const ready = () => !!(process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN) && (process.env.ADMIN_PASSWORD || '').length >= 12;
 const open = () => ready() && process.env.UPLOADS !== 'off';
