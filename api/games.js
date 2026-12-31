@@ -1,7 +1,7 @@
 // Rak game komunitas Pixel Cult. File dan catatannya disimpan di Vercel Blob (store PRIVATE).
 // Butuh: Blob store yang tersambung ke project, dan env ADMIN_PASSWORD (minimal 12 karakter).
 // Env UPLOADS=off menutup upload tanpa mengubah kode.
-import { get, put, del, BlobPreconditionFailedError } from '@vercel/blob';
+import { get, put, del, head, BlobPreconditionFailedError, BlobNotFoundError } from '@vercel/blob';
 import { inflateRawSync } from 'node:zlib';
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 
@@ -12,6 +12,8 @@ const ready = () => !!(process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_
 const open = () => ready() && process.env.UPLOADS !== 'off';
 const json = (d, status = 200, cache = 'no-store') => new Response(JSON.stringify(d), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': cache } });
 const fail = (code, status = 400) => json({ error: code }, status);
+// jenis kesalahannya ikut dikirim supaya gampang dicari; isinya hanya masuk ke log Vercel
+const broke = e => { console.error(e); return json({ error: 'server', kind: String(e?.constructor?.name || 'Error').slice(0, 60) }, 500) };
 const sha = s => createHash('sha256').update(s).digest();
 const clean = (s, n) => [...String(s ?? '').replace(/[\p{C}]+/gu, ' ').trim()].slice(0, n).join('');
 
@@ -37,12 +39,13 @@ function admin(r) {
 // ---- catatan game: satu file, ditulis hanya kalau belum diubah orang lain
 async function read(fresh) {
   const f = await get(DB, { access: 'private', useCache: !fresh });
-  if (!f || !f.stream) return { d: { live: [], wait: [] } };
-  return { d: await new Response(f.stream).json(), etag: f.blob.etag };
+  return f?.stream ? await new Response(f.stream).json() : { live: [], wait: [] };
 }
 async function edit(fn) {
   for (let i = 0; i < 5; i++) {
-    const { d, etag } = await read(true), out = fn(d);
+    // ETag diambil dari head(), sebelum isinya dibaca. ETag dari get() bisa berbentuk lemah (W/) dan selalu ditolak saat menulis.
+    const etag = await head(DB).then(h => h.etag, e => { if (e instanceof BlobNotFoundError) return; throw e });
+    const d = await read(true), out = fn(d);
     if (out?.error) return out;
     try {
       await put(DB, JSON.stringify(d), { access: 'private', contentType: 'application/json', cacheControlMaxAge: 60, ...(etag ? { allowOverwrite: true, ifMatch: etag } : {}) });
@@ -94,20 +97,20 @@ export async function GET(r) {
   try {
     if (q.has('all')) {
       if (!admin(r)) return fail('password', 401);
-      const { d } = await read(true);
+      const d = await read(true);
       return json({ wait: d.wait.map(shown), live: d.live.map(shown) });
     }
     if (q.has('jar')) {
-      const id = q.get('jar'), boss = r.headers.has('x-admin') && admin(r), { d } = await read(boss);
+      const id = q.get('jar'), boss = r.headers.has('x-admin') && admin(r), d = await read(boss);
       const g = d.live.find(x => x.id === id) || (boss && d.wait.find(x => x.id === id));
       const f = g && await get(`jar/${g.id}.jar`, { access: 'private' });
       if (!f?.stream) return fail('missing', 404);
       const name = g.name.normalize('NFKD').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'game';
       return new Response(f.stream, { headers: { 'content-type': 'application/java-archive', 'content-disposition': `attachment; filename="${name}.jar"`, 'x-content-type-options': 'nosniff', 'cache-control': boss ? 'no-store' : 'public, max-age=0, s-maxage=3600' } });
     }
-    const { d } = await read(false);
+    const d = await read(false);
     return json({ on: open(), games: d.live.map(shown) }, 200, 'public, max-age=0, s-maxage=300');
-  } catch (e) { console.error(e); return fail('server', 500) }
+  } catch (e) { return broke(e) }
 }
 
 export async function POST(r) {
@@ -128,7 +131,7 @@ export async function POST(r) {
     const hash = sha(b).toString('hex');
     const check = d => [...d.live, ...d.wait].some(x => x.hash === hash) ? { error: 'same' }
       : !boss && d.wait.length >= MAX_WAIT || [...d.live, ...d.wait].reduce((n, x) => n + x.size, b.length) > MAX_ALL ? { error: 'full' } : null;
-    const no = check((await read(true)).d);
+    const no = check(await read(true));
     if (no) return fail(no.error, 409);
     const g = { id: randomBytes(9).toString('hex'), name: clean(f.get('name'), 60) || info.name || 'Java game', by: info.by, icon: info.icon, size: b.length,
       cat: CATS.includes(f.get('cat')) ? f.get('cat') : 'other', desc: clean(f.get('desc'), 500), from: clean(f.get('from'), 30), at: Date.now(), hash };
@@ -138,9 +141,8 @@ export async function POST(r) {
     if (out?.error) { await del(`jar/${id}.jar`); return fail(out.error, 409) }
     return json({ ok: true, live: boss });
   } catch (e) {
-    console.error(e);
     if (id) await del(`jar/${id}.jar`).catch(() => {});
-    return fail('server', 500);
+    return broke(e);
   }
 }
 
@@ -158,5 +160,5 @@ export async function PATCH(r) {
     if (out?.error) return fail(out.error, 404);
     if (act === 'del') await del(`jar/${id}.jar`);
     return json({ ok: true });
-  } catch (e) { console.error(e); return fail('server', 500) }
+  } catch (e) { return broke(e) }
 }
