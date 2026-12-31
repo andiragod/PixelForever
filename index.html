@@ -108,8 +108,9 @@ body .lang{position:fixed;top:9px;z-index:42}
 body.started:not(.full) .nav,body.started:not(.full) .lang{visibility:visible}.full .lang{visibility:hidden}
 @media(min-width:941px){.hero{padding-top:72px!important;padding-bottom:24px!important}}
 @media(max-width:940px){.stage,.how,.band{scroll-margin-top:62px}.band{scroll-margin-top:24px}}
-@media(max-width:480px){body .nav{left:0;padding-inline:12px;gap:9px}body .nav .brand{display:inline-flex!important}body .nav a[href="#spin"]{display:block}body .nav a,body .lang button::after{font-size:21px!important}body .lang{right:4px}body .nav .brand svg{width:24px;height:24px}}
-@media(max-width:380px){body .nav{gap:7px;padding-inline:10px}body .nav a,body .lang button::after{font-size:19px!important}body .lang{right:0}}
+/* HP: logo di baris atas, tab di baris bawah */
+@media(max-width:480px){body .nav{flex-wrap:wrap;justify-content:space-between;gap:0 4px;padding:6px 14px 4px}body .nav .brand{display:inline-flex!important;flex:0 0 100%;font-size:29px!important;padding:6px 0}body .nav .brand span{position:static;width:auto;height:auto;clip-path:none;overflow:visible}body .nav a[href="#spin"]{display:block}body .nav a:not(.brand){font-size:25px!important;padding:8px 0 10px}body .lang{top:5px;right:6px}.stage,.how{scroll-margin-top:104px}.band{scroll-margin-top:62px}body .hero{padding-top:112px}}
+@media(max-width:350px){body .nav a:not(.brand){font-size:22px!important}}
 </style>
 <nav class="nav"><a href="#grow" class="brand"><svg viewBox="0 0 4 4" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M0 0h3v3h-2v1h-1zM1 1v1h1v-1zM3 3h1v1h-1z"/></svg><span>Pixel Cult</span></a><a href="#top" data-t="navG">Games</a><a href="#download" data-t="navD">Download</a><a href="#spin" data-t="navP">Spin</a><a href="#shop" data-t="navS">Shop</a><a href="https://discord.gg/dXkHtF7xn" target="_blank" rel="noopener">Discord</a></nav>
 <div class="lang"><button id="en" aria-pressed="true">English</button><button id="id" aria-pressed="false">Indonesia</button></div>
