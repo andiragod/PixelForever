@@ -20,11 +20,11 @@ button,.go,input::file-selector-button{font:400 26px/1 "Jersey 10",monospace;min
 @media(hover:hover){.go:hover,button:hover:not(:disabled){background:#fff}.pl:hover{background:var(--dot)!important}}
 :focus-visible{outline:3px solid var(--dot);outline-offset:3px}
 [hidden]{display:none!important}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px;padding:14px max(5vw,18px)}nav a{text-decoration:none;font-size:27px;padding:8px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}nav div{margin-left:auto}nav button,nav button:hover:not(:disabled){background:none;color:#fff;padding:8px}nav [aria-pressed=true]{text-decoration:underline;text-underline-offset:6px}
+html{scroll-padding-top:64px}nav{position:sticky;top:0;z-index:41;background:#000;display:flex;align-items:center;gap:clamp(12px,2.2vw,30px);padding:6px max(4vw,18px);min-height:60px}.brand{display:inline-flex;align-items:center;gap:.5em}.brand svg{width:1.15em;height:1.15em;flex:none}nav a{text-decoration:none;font-size:27px;padding:8px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}nav div{margin-left:auto}nav button,nav button:hover:not(:disabled){background:none;color:#fff;padding:8px}nav [aria-pressed=true]{text-decoration:underline;text-underline-offset:6px}
 .top{background:var(--dot);color:#000}.top p{font-size:28px}.top :focus-visible{outline-color:#000}
 .find{display:flex;gap:10px;max-width:none!important}
 input:not([type=checkbox]),select,textarea{width:100%;font:400 26px/1.2 "Jersey 10",monospace;min-height:52px;padding:10px 14px 12px;border:0;border-radius:0;background:#fff;color:#000;color-scheme:light}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips button{background:#000;color:#fff}.chips [aria-pressed=true]{background:#fff;color:#000}.top .chips button:hover:not(:disabled){background:#fff;color:#000}
+.dk{background:#000;color:#fff}.dk:hover{background:#fff!important;color:#000}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chips button{background:#000;color:#fff}.chips [aria-pressed=true]{background:#fff;color:#000}.top .chips button:hover:not(:disabled){background:#fff;color:#000}
 .list{list-style:none;padding:0;margin-block:26px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px}
 .list li{background:#17171b;padding:18px;display:flex;flex-direction:column;gap:12px}.hd{display:flex;gap:14px;align-items:center}.hd span{flex:1}
 .hd img,.hd i{width:64px;height:64px;flex:none;object-fit:contain;image-rendering:pixelated}.hd i{background:var(--dot);color:#000;display:grid;place-items:center;font:400 44px/1 "Tiny5",monospace}
@@ -36,14 +36,17 @@ form.up{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px
 /* iklan sengaja jauh dari tombol Download */
 #ads{padding-block:70px}#ads small{display:block;margin-bottom:8px}
 footer{font-size:22px;padding:30px max(5vw,18px) 40px}footer p{max-width:44em}
+@media(max-width:900px){.brand span{display:none}}@media(max-width:700px){nav .brand{display:none}nav [aria-pressed=true]{display:none}}@media(max-width:480px){nav a{font-size:23px}nav button{font-size:23px}nav{gap:9px;padding-inline:14px}}@media(max-width:380px){nav a,nav button{font-size:21px}}
 @media(max-width:640px){form.up{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
-<nav><a href="/">Pixel Cult</a><a href="#send" data-t="Upload game">Upload a game</a><a href="https://discord.gg/dXkHtF7xn" target="_blank" rel="noopener">Discord</a><div><button id="en">EN</button><button id="id">ID</button></div></nav>
+<script src="wipe.js"></script>
+<nav><a href="/" data-go class="brand" aria-label="Pixel Cult"><svg viewBox="0 0 4 4" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M0 0h3v3h-2v1h-1zM1 1v1h1v-1zM3 3h1v1h-1z"/></svg><span>Pixel Cult</span></a><a href="/#top" data-go data-t="Game">Games</a><a href="/#download" data-go>Download</a><a href="/#spin" data-go>Spin</a><a href="/#shop" data-go data-t="Toko">Shop</a><a href="https://discord.gg/dXkHtF7xn" target="_blank" rel="noopener">Discord</a><div><button id="en">EN</button><button id="id">ID</button></div></nav>
 <main>
 <section class="w top"><h1 data-t="Download Java Game, gratis">Free Java games to download</h1>
 <p data-t="Simpan file .jar-nya buat HP jadul atau emulator, atau langsung main di sini.">Save the .jar for your old phone or emulator, or play it right here.</p>
+<p><a class="go dk" href="#send" data-t="Upload game lo">Upload your game</a></p>
 <div class="find"><input id="q" type="search" aria-label="Search"></div>
 <div class="chips" id="cats"></div></section>
 <section class="w"><h2 id="count"></h2><ul class="list" id="list"></ul><p id="none" hidden data-t="Nggak ada game yang cocok. Coba kata lain.">No games match. Try another word.</p></section>
