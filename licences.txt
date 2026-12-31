@@ -1,11 +1,11 @@
-Pixel Forever: licences and sources
+Pixel Cult: licences and sources
 
 The Mac and Windows apps are built on FreeJ2ME-Plus (https://github.com/TASEmulators/freej2me-plus), free software under GPL-3.0.
-The full source code of both apps is in Pixel-Forever-Source.zip, next to this file.
+The full source code of both apps is in Pixel-Cult-Source.zip, next to this file.
 The web player is our own, free software under GPL-3.0-or-later. Its Java source is in player-source.txt, next to this file. The JavaScript part is readable in the page itself.
 Not affiliated with any phone brand or game publisher.
 
-Free games included in Pixel Forever
+Free games included in Pixel Cult
 
 1. Laser Mayhem, Cube 3D (originally named Rubik), Crates 3D
 Source: https://github.com/benryves/J2ME, built from commit dc8f8ad212fe13c74468d6e054051c5ab452577a, unmodified.

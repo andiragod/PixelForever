@@ -1,4 +1,4 @@
-Pixel Forever web player: Java class library source. GPL-3.0-or-later. The JavaScript part is readable in index.html.
+Pixel Cult web player: Java class library source. GPL-3.0-or-later. The JavaScript part is readable in index.html.
 //// java/lang/Exception.java
 package java.lang; public class Exception extends Throwable{public Exception(){}public Exception(String s){super(s);}}
 //// java/lang/Error.java
