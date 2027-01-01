@@ -3,5 +3,6 @@
   "private": true,
   "type": "module",
   "engines": { "node": ">=22" },
+  "scripts": { "artifact": "node scripts/build-artifact.mjs" },
   "dependencies": { "@vercel/blob": "3.0.1" }
 }
