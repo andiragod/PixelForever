@@ -1091,7 +1091,9 @@ const TK={up:[.156,.606,'W'],left:[.068,.759,'A'],down:[.156,.91,'S'],right:[.24
 const TCODE={KeyW:'up',ArrowUp:'up',KeyA:'left',ArrowLeft:'left',KeyS:'down',ArrowDown:'down',KeyD:'right',ArrowRight:'right',Space:'jump',Enter:'hit',NumpadEnter:'hit',KeyP:'pause'};
 let tHeld=[],tAt=null,tEd=null,tMem={};
 function tGet(){if(!cur)return{on:false,p:{}};const id=cur.id;if(!tMem[id]){let v={};try{v=JSON.parse(store('pf-tk-'+id)||'{}')}catch{}tMem[id]={on:!!v.on,p:v.p||{}}}return tMem[id]}
-const tSave=()=>{if(cur)store('pf-tk-'+cur.id,JSON.stringify(tGet()))},tOn=()=>!!cur&&tGet().on,tPos=n=>tGet().p[n]||TK[n].slice(0,2);
+// posisi awal ditulis menurut layar yang dilihat pemain, lalu diubah ke layar game kalau gamenya diputar
+const tVis=(x,y)=>{const q=cur&&cur.rot||0;return q===1?[y,1-x]:q===2?[1-x,1-y]:q===3?[1-y,x]:[x,y]};
+const tSave=()=>{if(cur)store('pf-tk-'+cur.id,JSON.stringify(tGet()))},tOn=()=>!!cur&&tGet().on,tPos=n=>tGet().p[n]||tVis(TK[n][0],TK[n][1]);
 const tName=n=>n==='jump'?W('Spasi','Space'):TK[n][2];
 function tAim(){const l=tHeld[tHeld.length-1];if(!l)return null;if(!DPAD.includes(l))return{p:tPos(l)};
  const d=tHeld.filter(n=>DPAD.includes(n)).slice(-2),a=tPos(d[d.length-1]);if(d.length<2||DPAD.indexOf(d[0])%2===DPAD.indexOf(d[1])%2)return{p:a,d:1};const b=tPos(d[0]);return{p:[(a[0]+b[0])/2,(a[1]+b[1])/2],d:1}}
@@ -1108,7 +1110,7 @@ function tToggle(){if(!cur)return;const s=tGet();tAll();s.on=!s.on;tSave();const
 // posisi jari di layar game, dalam pecahan, mengikuti putaran layar
 function tFrac(e){const r=run.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,q=cur.rot||0,[u,v]=q===1?[y,1-x]:q===2?[1-x,1-y]:q===3?[1-y,x]:[x,y];return[Math.max(0,Math.min(1,u)),Math.max(0,Math.min(1,v))]}
 function tSync(){const o=$('tko');if(!o)return;const z=+(ph.style.transform.match(/scale\(([\d.]+)/)||[0,1])[1]||1;Object.assign(o.style,{width:run.style.width,height:run.style.height,transform:run.style.transform,fontSize:15/z+'px'});
- o.innerHTML=Object.keys(TK).map(n=>{const[x,y]=tPos(n);return`<b data-n="${n}" style="left:${x*100}%;top:${y*100}%">${tName(n)}</b>`}).join('')}
+ o.innerHTML=Object.keys(TK).map(n=>{const[x,y]=tPos(n);return`<b data-n="${n}" style="left:${x*100}%;top:${y*100}%;rotate:${-(cur.rot||0)*90}deg">${tName(n)}</b>`}).join('')}
 function tEdit(on){const bar=$('tkbar');if(!on){if(!tEd)return;tEd=null;$('tko')?.remove();bar.hidden=true;if(G&&mode==='jar'){G.pause(false);run.focus({preventScroll:true})}return}
  if(!G||tEd)return;if(mode!=='jar')goJar();if(mode!=='jar')return;allUp();lepasJari();const s=tGet();if(!s.on){s.on=true;tSave()}G.pause(true);tEd=1;
  const o=document.createElement('div');o.id='tko';$('screen').appendChild(o);tSync();
