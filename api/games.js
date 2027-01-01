@@ -1,11 +1,14 @@
 // Rak game komunitas Pixel Cult. File dan catatannya disimpan di Vercel Blob (store PRIVATE).
 // Butuh: Blob store yang tersambung ke project, dan env ADMIN_PASSWORD (minimal 12 karakter).
 // Env UPLOADS=off menutup upload tanpa mengubah kode.
+// Di deploy preview Vercel (branch selain main) semua file ditaruh di folder preview/ di Blob,
+// jadi nyoba upload di link preview nggak nyentuh rak game yang live.
 import { get, put, del, head, BlobPreconditionFailedError, BlobNotFoundError } from '@vercel/blob';
 import { inflateRawSync } from 'node:zlib';
 import { createHash, randomBytes, timingSafeEqual } from 'node:crypto';
 
-const DB = 'data.json', MAX = 4e6, MAX_WAIT = 100, MAX_ALL = 800e6, PER_IP = 5, PER_ALL = 40;
+const P = process.env.VERCEL_ENV === 'preview' ? 'preview/' : '';
+const DB = P + 'data.json', MAX = 4e6, MAX_WAIT = 100, MAX_ALL = 800e6, PER_IP = 5, PER_ALL = 40;
 export const CATS = ['action', 'adventure', 'racing', 'puzzle', 'sport', 'simulation', 'rpg', 'other'];
 
 const ready = () => !!(process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN) && (process.env.ADMIN_PASSWORD || '').length >= 12;
@@ -103,7 +106,7 @@ export async function GET(r) {
     if (q.has('jar')) {
       const id = q.get('jar'), boss = r.headers.has('x-admin') && admin(r), d = await read(boss);
       const g = d.live.find(x => x.id === id) || (boss && d.wait.find(x => x.id === id));
-      const f = g && await get(`jar/${g.id}.jar`, { access: 'private' });
+      const f = g && await get(`${P}jar/${g.id}.jar`, { access: 'private' });
       if (!f?.stream) return fail('missing', 404);
       const name = g.name.normalize('NFKD').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'game';
       return new Response(f.stream, { headers: { 'content-type': 'application/java-archive', 'content-disposition': `attachment; filename="${name}.jar"`, 'x-content-type-options': 'nosniff', 'cache-control': boss ? 'no-store' : 'public, max-age=0, s-maxage=3600' } });
@@ -135,13 +138,13 @@ export async function POST(r) {
     if (no) return fail(no.error, 409);
     const g = { id: randomBytes(9).toString('hex'), name: clean(f.get('name'), 60) || info.name || 'Java game', by: info.by, icon: info.icon, size: b.length,
       cat: CATS.includes(f.get('cat')) ? f.get('cat') : 'other', desc: clean(f.get('desc'), 500), from: clean(f.get('from'), 30), at: Date.now(), hash };
-    await put(`jar/${g.id}.jar`, b, { access: 'private', contentType: 'application/java-archive' });
+    await put(`${P}jar/${g.id}.jar`, b, { access: 'private', contentType: 'application/java-archive' });
     id = g.id;
     const out = await edit(d => { const n = check(d); if (n) return n; (boss ? d.live : d.wait).unshift(g) });
-    if (out?.error) { await del(`jar/${id}.jar`); return fail(out.error, 409) }
+    if (out?.error) { await del(`${P}jar/${id}.jar`); return fail(out.error, 409) }
     return json({ ok: true, live: boss });
   } catch (e) {
-    if (id) await del(`jar/${id}.jar`).catch(() => {});
+    if (id) await del(`${P}jar/${id}.jar`).catch(() => {});
     return broke(e);
   }
 }
@@ -158,7 +161,7 @@ export async function PATCH(r) {
       if (act === 'show') d.live.unshift(g);
     });
     if (out?.error) return fail(out.error, 404);
-    if (act === 'del') await del(`jar/${id}.jar`);
+    if (act === 'del') await del(`${P}jar/${id}.jar`);
     return json({ ok: true });
   } catch (e) { return broke(e) }
 }
